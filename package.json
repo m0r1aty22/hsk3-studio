@@ -1,0 +1,36 @@
+{
+  "name": "hsk3-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build-corpus": "npx tsx scripts/build-hsk-corpus.mts",
+    "extract-hanzi": "node scripts/extract-hanzi-data.mjs",
+    "validate-data": "node scripts/validate-curriculum.mjs",
+    "build": "node scripts/extract-hanzi-data.mjs && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "hanzi-writer": "^3.7.3",
+    "lucide-react": "^0.511.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.5.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.4",
+    "@testing-library/react": "^16.3.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "hanzi-writer-data": "^2.0.1",
+    "jsdom": "^26.1.0",
+    "tailwindcss": "^4.1.4",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.3"
+  }
+}

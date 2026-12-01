@@ -1,0 +1,4210 @@
+[
+  {
+    "id": "hsk2-001",
+    "level": "2",
+    "syllabusNo": 1,
+    "officialHeadword": "啊",
+    "simplified": "啊",
+    "traditional": "啊",
+    "pinyin": "a",
+    "numericPinyin": "a5",
+    "hanViet": "A",
+    "pos": "Trợ từ",
+    "meaningVi": "a, nhỉ, đấy, nhé (trợ từ ngữ khí đặt cuối câu để cảm thán hoặc làm dịu câu)",
+    "radical": "口",
+    "unitId": 8,
+    "example": {
+      "zh": "这里的风景真漂亮啊！",
+      "pinyin": "Zhèlǐ de fēngjǐng zhēn piàoliang a!",
+      "vi": "Phong cảnh ở đây đẹp thật đấy!"
+    },
+    "usageNote": "Đặt cuối câu cảm thán (真好吃啊！), câu hỏi thân mật (你去哪儿啊？) hoặc câu nhắc nhở nhẹ nhàng (快走啊！)."
+  },
+  {
+    "id": "hsk2-002",
+    "level": "2",
+    "syllabusNo": 2,
+    "officialHeadword": "爱好",
+    "simplified": "爱好",
+    "traditional": "愛好",
+    "pinyin": "ài hào",
+    "numericPinyin": "ai4 hao4",
+    "hanViet": "Ái hiếu",
+    "pos": "Động từ · Danh từ",
+    "meaningVi": "sở thích; yêu thích, đam mê",
+    "radical": "爫",
+    "classifiers": [
+      "个"
+    ],
+    "unitId": 5,
+    "example": {
+      "zh": "我的爱好是打篮球和听音乐。",
+      "pinyin": "Wǒ de àihào shì dǎ lánqiú hé tīng yīnyuè.",
+      "vi": "Sở thích của tôi là chơi bóng rổ và nghe nhạc."
+    },
+    "usageNote": "Chữ 好 trong 爱好 đọc thanh 4 là hào (hiếu – thích), không đọc thanh 3 là hǎo."
+  },
+  {
+    "id": "hsk2-003",
+    "level": "2",
+    "syllabusNo": 3,
+    "officialHeadword": "白色",
+    "simplified": "白色",
+    "traditional": "白色",
+    "pinyin": "bái sè",
+    "numericPinyin": "bai2 se4",
+    "hanViet": "Bạch sắc",
+    "pos": "Danh từ",
+    "meaningVi": "màu trắng",
+    "radical": "白",
+    "unitId": 4,
+    "example": {
+      "zh": "我最喜欢穿白色的衣服。",
+      "pinyin": "Wǒ zuì xǐhuan chuān báisè de yīfu.",
+      "vi": "Tôi thích mặc quần áo màu trắng nhất."
+    }
+  },
+  {
+    "id": "hsk2-004",
+    "level": "2",
+    "syllabusNo": 4,
+    "officialHeadword": "班",
+    "simplified": "班",
+    "traditional": "班",
+    "pinyin": "bān",
+    "numericPinyin": "ban1",
+    "hanViet": "Ban",
+    "pos": "Danh từ · Lượng từ",
+    "meaningVi": "lớp học; ca làm việc; chuyến (xe, máy bay)",
+    "radical": "王",
+    "unitId": 6,
+    "example": {
+      "zh": "我们班有二十五个学生。",
+      "pinyin": "Wǒmen bān yǒu èrshíwǔ ge xuésheng.",
+      "vi": "Lớp chúng tôi có hai mươi lăm học sinh."
+    }
+  },
+  {
+    "id": "hsk2-005",
+    "level": "2",
+    "syllabusNo": 5,
+    "officialHeadword": "帮",
+    "simplified": "帮",
+    "traditional": "幫",
+    "pinyin": "bāng",
+    "numericPinyin": "bang1",
+    "hanViet": "Bang",
+    "pos": "Động từ",
+    "meaningVi": "giúp, giúp đỡ",
+    "radical": "巾",
+    "unitId": 7,
+    "example": {
+      "zh": "你能帮我拿一下这个书包吗？",
+      "pinyin": "Nǐ néng bāng wǒ ná yíxià zhège shūbāo ma?",
+      "vi": "Bạn có thể giúp tôi cầm chiếc cặp sách này một lát không?"
+    },
+    "usageNote": "Phân biệt 帮 và 帮忙: 帮 mang tân ngữ trực tiếp (帮我 = giúp tôi, 帮他做饭 = giúp anh ấy nấu cơm), còn 帮忙 là động từ ly hợp nên KHÔNG nói 帮忙我 (phải nói 帮我的忙)."
+  },
+  {
+    "id": "hsk2-006",
+    "level": "2",
+    "syllabusNo": 6,
+    "officialHeadword": "帮忙",
+    "simplified": "帮忙",
+    "traditional": "幫忙",
+    "pinyin": "bāng máng",
+    "numericPinyin": "bang1 mang2",
+    "hanViet": "Bang mang",
+    "pos": "Động từ",
+    "meaningVi": "giúp đỡ, phụ giúp",
+    "radical": "巾",
+    "unitId": 7,
+    "example": {
+      "zh": "谢谢你今天来帮忙！",
+      "pinyin": "Xièxie nǐ jīntiān lái bāngmáng!",
+      "vi": "Cảm ơn bạn hôm nay đã đến giúp đỡ!"
+    },
+    "usageNote": "Là động từ ly hợp (帮 + 忙): không đặt đối tượng ngay sau 帮忙; muốn thêm đối tượng dùng 帮 + [ai] + 的忙 hoặc 帮 + [ai] + 忙 (ví dụ: 帮我一个忙)."
+  },
+  {
+    "id": "hsk2-007",
+    "level": "2",
+    "syllabusNo": 7,
+    "officialHeadword": "包",
+    "simplified": "包",
+    "traditional": "包",
+    "pinyin": "bāo",
+    "numericPinyin": "bao1",
+    "hanViet": "Bao",
+    "pos": "Động từ · Danh từ · Lượng từ",
+    "meaningVi": "túi, cặp, ba lô; gói, bọc; gói (lượng từ)",
+    "radical": "勹",
+    "unitId": 4,
+    "example": {
+      "zh": "我的手机和钱包都在包里。",
+      "pinyin": "Wǒ de shǒujī hé qiánbāo dōu zài bāo lǐ.",
+      "vi": "Điện thoại và ví tiền của tôi đều ở trong túi."
+    }
+  },
+  {
+    "id": "hsk2-008",
+    "level": "2",
+    "syllabusNo": 8,
+    "officialHeadword": "本子",
+    "simplified": "本子",
+    "traditional": "本子",
+    "pinyin": "běn zi",
+    "numericPinyin": "ben3 zi5",
+    "hanViet": "Bản tử",
+    "pos": "Danh từ",
+    "meaningVi": "vở, quyển vở, sổ tay",
+    "radical": "木",
+    "classifiers": [
+      "本"
+    ],
+    "unitId": 6,
+    "example": {
+      "zh": "我买了一支笔和一个新本子。",
+      "pinyin": "Wǒ mǎi le yì zhī bǐ hé yí ge xīn běnzi.",
+      "vi": "Tôi đã mua một cây bút và một quyển vở mới."
+    }
+  },
+  {
+    "id": "hsk2-009",
+    "level": "2",
+    "syllabusNo": 9,
+    "officialHeadword": "比",
+    "simplified": "比",
+    "traditional": "比",
+    "pinyin": "bǐ",
+    "numericPinyin": "bi3",
+    "hanViet": "Tỷ",
+    "pos": "Động từ · Giới từ",
+    "meaningVi": "so với, hơn (dùng trong câu so sánh); so sánh, thi đấu",
+    "radical": "比",
+    "unitId": 4,
+    "example": {
+      "zh": "哥哥比我高一点儿。",
+      "pinyin": "Gēge bǐ wǒ gāo yìdiǎnr.",
+      "vi": "Anh trai cao hơn tôi một chút."
+    },
+    "usageNote": "Cấu trúc so sánh hơn: A + 比 + B + Tính từ. Lỗi cực kỳ phổ biến của người Việt: KHÔNG dùng 很, 非常, 太 trước tính từ trong câu chữ 比 (nói 他比我高 hoặc 他比我高得多, tuyệt đối không nói 他比我很高)."
+  },
+  {
+    "id": "hsk2-010",
+    "level": "2",
+    "syllabusNo": 10,
+    "officialHeadword": "笔",
+    "simplified": "笔",
+    "traditional": "筆",
+    "pinyin": "bǐ",
+    "numericPinyin": "bi3",
+    "hanViet": "Bút",
+    "pos": "Danh từ · Lượng từ",
+    "meaningVi": "bút (bút bi, bút chì, bút lông)",
+    "radical": "竹",
+    "classifiers": [
+      "支",
+      "枝"
+    ],
+    "unitId": 6,
+    "example": {
+      "zh": "请借我一支笔写名字。",
+      "pinyin": "Qǐng jiè wǒ yì zhī bǐ xiě míngzi.",
+      "vi": "Xin cho tôi mượn một cây bút để viết tên."
+    }
+  },
+  {
+    "id": "hsk2-011",
+    "level": "2",
+    "syllabusNo": 11,
+    "officialHeadword": "别1",
+    "simplified": "别",
+    "traditional": "別",
+    "pinyin": "bié",
+    "numericPinyin": "bie2",
+    "hanViet": "Biệt",
+    "pos": "Phó từ",
+    "meaningVi": "đừng, chớ (biểu thị khuyên ngăn hoặc cấm đoán)",
+    "radical": "刂",
+    "unitId": 8,
+    "example": {
+      "zh": "外面下雨了，别忘了带伞。",
+      "pinyin": "Wàimian xiàyǔ le, bié wàng le dài sǎn.",
+      "vi": "Bên ngoài mưa rồi, đừng quên mang ô nhé."
+    },
+    "usageNote": "别 tương đương 不要 nhưng ngắn gọn và tự nhiên hơn trong khẩu ngữ (别说话！ = Đừng nói chuyện!, 别去了 = Đừng đi nữa)."
+  },
+  {
+    "id": "hsk2-012",
+    "level": "2",
+    "syllabusNo": 12,
+    "officialHeadword": "不错",
+    "simplified": "不错",
+    "traditional": "不錯",
+    "pinyin": "bú cuò",
+    "numericPinyin": "bu2 cuo4",
+    "hanViet": "Bất thác",
+    "pos": "Tính từ",
+    "meaningVi": "khá tốt, không tệ, rất ổn",
+    "radical": "一",
+    "unitId": 3,
+    "example": {
+      "zh": "这家饭馆的菜味道真不错！",
+      "pinyin": "Zhè jiā fànguǎn de cài wèidao zhēn búcuò!",
+      "vi": "Món ăn ở quán này hương vị thật không tệ chút nào!"
+    },
+    "usageNote": "Tuy có nghĩa đen là \"không sai\", trong giao tiếp 不错 là lời khen rất tự nhiên tương đương \"khá hay / khá ngon / tốt lắm\"."
+  },
+  {
+    "id": "hsk2-013",
+    "level": "2",
+    "syllabusNo": 13,
+    "officialHeadword": "不好意思",
+    "simplified": "不好意思",
+    "traditional": "不好意思",
+    "pinyin": "bù hǎo yì si",
+    "numericPinyin": "bu4 hao3 yi4 si5",
+    "hanViet": "Bất hảo ý tư",
+    "pos": "Cụm từ",
+    "meaningVi": "ngại quá, xấu hổ; xin lỗi (khi làm phiền ai)",
+    "radical": "一",
+    "unitId": 7,
+    "example": {
+      "zh": "不好意思，请问洗手间在哪里？",
+      "pinyin": "Bù hǎoyìsi, qǐngwèn xǐshǒujiān zài nǎlǐ?",
+      "vi": "Xin lỗi làm phiền, cho hỏi nhà vệ sinh ở đâu ạ?"
+    },
+    "usageNote": "Nhẹ nhàng hơn 对不起, dùng rất nhiều để mở đầu khi nhờ vả, hỏi đường hoặc xin lỗi vì sự cố nhỏ."
+  },
+  {
+    "id": "hsk2-014",
+    "level": "2",
+    "syllabusNo": 14,
+    "officialHeadword": "长",
+    "simplified": "长",
+    "traditional": "長",
+    "pinyin": "cháng",
+    "numericPinyin": "chang2",
+    "hanViet": "Trường",
+    "pos": "Tính từ",
+    "meaningVi": "dài (khoảng cách hoặc thời gian)",
+    "radical": "长",
+    "unitId": 4,
+    "example": {
+      "zh": "这条裤子有点儿长。",
+      "pinyin": "Zhè tiáo kùzi yǒudiǎnr cháng.",
+      "vi": "Chiếc quần này hơi dài một chút."
+    },
+    "usageNote": "Chú ý phân biệt âm đọc: cháng là tính từ \"dài\", còn zhǎng là động từ \"lớn lên, mọc\" hoặc danh từ \"người đứng đầu\" (校长)."
+  },
+  {
+    "id": "hsk2-015",
+    "level": "2",
+    "syllabusNo": 15,
+    "officialHeadword": "车站",
+    "simplified": "车站",
+    "traditional": "車站",
+    "pinyin": "chē zhàn",
+    "numericPinyin": "che1 zhan4",
+    "hanViet": "Xa trạm",
+    "pos": "Danh từ",
+    "meaningVi": "bến xe, trạm xe, nhà ga",
+    "radical": "车",
+    "classifiers": [
+      "处",
+      "个"
+    ],
+    "unitId": 1,
+    "example": {
+      "zh": "我家离公交车站很近，走路五分钟就到了。",
+      "pinyin": "Wǒ jiā lí gōngjiāochēzhàn hěn jìn, zǒulù wǔ fēnzhōng jiù dào le.",
+      "vi": "Nhà tôi rất gần bến xe buýt, đi bộ năm phút là tới."
+    }
+  },
+  {
+    "id": "hsk2-016",
+    "level": "2",
+    "syllabusNo": 16,
+    "officialHeadword": "出",
+    "simplified": "出",
+    "traditional": "出",
+    "pinyin": "chū",
+    "numericPinyin": "chu1",
+    "hanViet": "Xuất",
+    "pos": "Động từ",
+    "meaningVi": "ra, đi ra, xuất hiện",
+    "radical": "凵",
+    "unitId": 3,
+    "example": {
+      "zh": "今天太阳出来了，我们出门走走吧。",
+      "pinyin": "Jīntiān tàiyáng chūlái le, wǒmen chūmén zǒuzou ba.",
+      "vi": "Hôm nay mặt trời ló ra rồi, chúng ta ra ngoài đi dạo nhé."
+    }
+  },
+  {
+    "id": "hsk2-017",
+    "level": "2",
+    "syllabusNo": 17,
+    "officialHeadword": "出国",
+    "simplified": "出国",
+    "traditional": "出國",
+    "pinyin": "chū guó",
+    "numericPinyin": "chu1 guo2",
+    "hanViet": "Xuất quốc",
+    "pos": "Động từ",
+    "meaningVi": "ra nước ngoài, xuất ngoại",
+    "radical": "凵",
+    "unitId": 1,
+    "example": {
+      "zh": "明年我准备出国旅游。",
+      "pinyin": "Míngnián wǒ zhǔnbèi chūguó lǚyóu.",
+      "vi": "Năm sau tôi dự định ra nước ngoài du lịch."
+    }
+  },
+  {
+    "id": "hsk2-018",
+    "level": "2",
+    "syllabusNo": 18,
+    "officialHeadword": "出来",
+    "simplified": "出来",
+    "traditional": "出來",
+    "pinyin": "chū lái",
+    "numericPinyin": "chu1 lai2",
+    "hanViet": "Xuất lai",
+    "pos": "Động từ",
+    "meaningVi": "đi ra, bước ra (hướng về phía người nói)",
+    "radical": "凵",
+    "unitId": 3,
+    "example": {
+      "zh": "我已经在饭馆门口了，你快出来吧！",
+      "pinyin": "Wǒ yǐjīng zài fànguǎn ménkǒu le, nǐ kuài chūlái ba!",
+      "vi": "Tôi đã ở cổng quán ăn rồi, bạn mau đi ra đi!"
+    },
+    "usageNote": "出来 chỉ hướng đi từ trong ra ngoài VỀ PHÍA người nói (người nói đang ở ngoài), còn 出去 chỉ hướng đi ra XA người nói (người nói đang ở trong)."
+  },
+  {
+    "id": "hsk2-019",
+    "level": "2",
+    "syllabusNo": 19,
+    "officialHeadword": "出门",
+    "simplified": "出门",
+    "traditional": "出門",
+    "pinyin": "chū mén",
+    "numericPinyin": "chu1 men2",
+    "hanViet": "Xuất môn",
+    "pos": "Động từ",
+    "meaningVi": "ra ngoài, ra khỏi nhà",
+    "radical": "凵",
+    "unitId": 3,
+    "example": {
+      "zh": "早上八点我出门去上班。",
+      "pinyin": "Zǎoshang bā diǎn wǒ chūmén qù shàngbān.",
+      "vi": "Tám giờ sáng tôi ra khỏi nhà đi làm."
+    }
+  },
+  {
+    "id": "hsk2-020",
+    "level": "2",
+    "syllabusNo": 20,
+    "officialHeadword": "出去",
+    "simplified": "出去",
+    "traditional": "出去",
+    "pinyin": "chū qù",
+    "numericPinyin": "chu1 qu4",
+    "hanViet": "Xuất khứ",
+    "pos": "Động từ",
+    "meaningVi": "đi ra ngoài (rời xa người nói)",
+    "radical": "凵",
+    "unitId": 3,
+    "example": {
+      "zh": "今天天气很好，我们出去吃饭吧。",
+      "pinyin": "Jīntiān tiānqì hěn hǎo, wǒmen chūqù chīfàn ba.",
+      "vi": "Hôm nay thời tiết rất đẹp, chúng ta ra ngoài ăn cơm nhé."
+    }
+  },
+  {
+    "id": "hsk2-021",
+    "level": "2",
+    "syllabusNo": 21,
+    "officialHeadword": "床",
+    "simplified": "床",
+    "traditional": "床",
+    "pinyin": "chuáng",
+    "numericPinyin": "chuang2",
+    "hanViet": "Sàng",
+    "pos": "Danh từ",
+    "meaningVi": "cái giường",
+    "radical": "广",
+    "classifiers": [
+      "张"
+    ],
+    "unitId": 2,
+    "example": {
+      "zh": "我太累了，想早点儿上床睡觉。",
+      "pinyin": "Wǒ tài lèi le, xiǎng zǎodiǎnr shàngchuáng shuìjiào.",
+      "vi": "Tôi mệt quá rồi, muốn lên giường đi ngủ sớm một chút."
+    }
+  },
+  {
+    "id": "hsk2-022",
+    "level": "2",
+    "syllabusNo": 22,
+    "officialHeadword": "词",
+    "simplified": "词",
+    "traditional": "詞",
+    "pinyin": "cí",
+    "numericPinyin": "ci2",
+    "hanViet": "Từ",
+    "pos": "Danh từ",
+    "meaningVi": "từ, từ vựng",
+    "radical": "讠",
+    "unitId": 6,
+    "example": {
+      "zh": "这个中文词是什么意思？",
+      "pinyin": "Zhège Zhōngwén cí shì shénme yìsi?",
+      "vi": "Từ tiếng Trung này có nghĩa là gì?"
+    },
+    "usageNote": "Phân biệt 字 (từng chữ Hán đơn lẻ) và 词 (từ vựng có nghĩa, có thể gồm 1 hoặc nhiều chữ Hán)."
+  },
+  {
+    "id": "hsk2-023",
+    "level": "2",
+    "syllabusNo": 23,
+    "officialHeadword": "次",
+    "simplified": "次",
+    "traditional": "次",
+    "pinyin": "cì",
+    "numericPinyin": "ci4",
+    "hanViet": "Thứ",
+    "pos": "Lượng từ · Tính từ",
+    "meaningVi": "lần, lượt (lượng từ chỉ số lần hành động)",
+    "radical": "欠",
+    "unitId": 6,
+    "example": {
+      "zh": "我去过两次北京。",
+      "pinyin": "Wǒ qùguo liǎng cì Běijīng.",
+      "vi": "Tôi đã từng đến Bắc Kinh hai lần."
+    },
+    "usageNote": "Đặt sau động từ để đếm số lần: 一次 (một lần), 两次 (hai lần), 第一次 (lần đầu tiên)."
+  },
+  {
+    "id": "hsk2-024",
+    "level": "2",
+    "syllabusNo": 24,
+    "officialHeadword": "从",
+    "simplified": "从",
+    "traditional": "從",
+    "pinyin": "cóng",
+    "numericPinyin": "cong2",
+    "hanViet": "Tòng",
+    "pos": "Giới từ · Phó từ",
+    "meaningVi": "từ (chỉ điểm xuất phát về thời gian hoặc không gian)",
+    "radical": "人",
+    "unitId": 8,
+    "example": {
+      "zh": "从我家到学校走路只要十分钟。",
+      "pinyin": "Cóng wǒ jiā dào xuéxiào zǒulù zhǐ yào shí fēnzhōng.",
+      "vi": "Từ nhà tôi đến trường đi bộ chỉ mất mười phút."
+    },
+    "usageNote": "Cấu trúc cực thông dụng: 从 A 到 B (từ A đến B), dùng cho cả địa điểm (从北京到上海) lẫn thời gian (从星期一到星期五)."
+  },
+  {
+    "id": "hsk2-025",
+    "level": "2",
+    "syllabusNo": 25,
+    "officialHeadword": "从小",
+    "simplified": "从小",
+    "traditional": "從小",
+    "pinyin": "cóng xiǎo",
+    "numericPinyin": "cong2 xiao3",
+    "hanViet": "Tòng tiểu",
+    "pos": "Phó từ",
+    "meaningVi": "từ nhỏ, từ bé",
+    "radical": "人",
+    "unitId": 8,
+    "example": {
+      "zh": "她从小就喜欢画画和跳舞。",
+      "pinyin": "Tā cóngxiǎo jiù xǐhuan huàhuà hé tiàowǔ.",
+      "vi": "Từ nhỏ cô ấy đã thích vẽ tranh và nhảy múa."
+    }
+  },
+  {
+    "id": "hsk2-026",
+    "level": "2",
+    "syllabusNo": 26,
+    "officialHeadword": "错",
+    "simplified": "错",
+    "traditional": "錯",
+    "pinyin": "cuò",
+    "numericPinyin": "cuo4",
+    "hanViet": "Thác",
+    "pos": "Tính từ",
+    "meaningVi": "sai, nhầm, lỗi",
+    "radical": "钅",
+    "unitId": 6,
+    "example": {
+      "zh": "对不起，我写错这个汉字了。",
+      "pinyin": "Duìbuqǐ, wǒ xiěcuò zhège Hànzì le.",
+      "vi": "Xin lỗi, tôi viết nhầm chữ Hán này rồi."
+    },
+    "usageNote": "Thường làm bổ ngữ kết quả ngay sau động từ: 写错 (viết sai), 听错 (nghe nhầm), 说错 (nói nhầm), 找错 (tìm nhầm)."
+  },
+  {
+    "id": "hsk2-027",
+    "level": "2",
+    "syllabusNo": 27,
+    "officialHeadword": "打1",
+    "simplified": "打",
+    "traditional": "打",
+    "pinyin": "dǎ",
+    "numericPinyin": "da3",
+    "hanViet": "Đả",
+    "pos": "Động từ",
+    "meaningVi": "đánh; chơi (môn bóng dùng tay như bóng rổ); gọi (điện thoại); bắt (xe)",
+    "radical": "扌",
+    "unitId": 5,
+    "example": {
+      "zh": "哥哥下午经常和朋友一起打篮球。",
+      "pinyin": "Gēge xiàwǔ jīngcháng hé péngyou yìqǐ dǎ lánqiú.",
+      "vi": "Buổi chiều anh trai thường chơi bóng rổ cùng bạn bè."
+    },
+    "usageNote": "Các môn bóng dùng tay dùng 打 (打篮球 = chơi bóng rổ, 打乒乓球 = chơi bóng bàn), còn đá bóng dùng chân phải dùng 踢 (踢足球)."
+  },
+  {
+    "id": "hsk2-028",
+    "level": "2",
+    "syllabusNo": 28,
+    "officialHeadword": "打车",
+    "simplified": "打车",
+    "traditional": "打車",
+    "pinyin": "dǎ chē",
+    "numericPinyin": "da3 che1",
+    "hanViet": "Đả xa",
+    "pos": "Động từ",
+    "meaningVi": "bắt taxi, gọi xe taxi",
+    "radical": "扌",
+    "unitId": 1,
+    "example": {
+      "zh": "外面下雨了，我们打车去机场吧。",
+      "pinyin": "Wàimian xiàyǔ le, wǒmen dǎchē qù jīchǎng ba.",
+      "vi": "Bên ngoài trời mưa rồi, chúng ta bắt taxi ra sân bay nhé."
+    }
+  },
+  {
+    "id": "hsk2-029",
+    "level": "2",
+    "syllabusNo": 29,
+    "officialHeadword": "打开",
+    "simplified": "打开",
+    "traditional": "打開",
+    "pinyin": "dǎ kāi",
+    "numericPinyin": "da3 kai1",
+    "hanViet": "Đả khai",
+    "pos": "Động từ",
+    "meaningVi": "mở ra (cửa, sách, hộp); bật lên (máy tính, điện thoại)",
+    "radical": "扌",
+    "unitId": 4,
+    "example": {
+      "zh": "请大家打开书，翻到第十页。",
+      "pinyin": "Qǐng dàjiā dǎkāi shū, fān dào dì-shí yè.",
+      "vi": "Mời mọi người mở sách ra, lật đến trang mười."
+    }
+  },
+  {
+    "id": "hsk2-030",
+    "level": "2",
+    "syllabusNo": 30,
+    "officialHeadword": "但",
+    "simplified": "但",
+    "traditional": "但",
+    "pinyin": "dàn",
+    "numericPinyin": "dan4",
+    "hanViet": "Đãn",
+    "pos": "Liên từ · Phó từ",
+    "meaningVi": "nhưng, nhưng mà, tuy nhiên",
+    "radical": "亻",
+    "unitId": 8,
+    "example": {
+      "zh": "这件衣服很好看，但有点儿贵。",
+      "pinyin": "Zhè jiàn yīfu hěn hǎokàn, dàn yǒudiǎnr guì.",
+      "vi": "Chiếc áo này rất đẹp, nhưng hơi đắt."
+    }
+  },
+  {
+    "id": "hsk2-031",
+    "level": "2",
+    "syllabusNo": 31,
+    "officialHeadword": "但是",
+    "simplified": "但是",
+    "traditional": "但是",
+    "pinyin": "dàn shì",
+    "numericPinyin": "dan4 shi4",
+    "hanViet": "Đãn thị",
+    "pos": "Liên từ",
+    "meaningVi": "nhưng, nhưng mà, tuy nhiên",
+    "radical": "亻",
+    "unitId": 8,
+    "example": {
+      "zh": "虽然今天很冷，但是太阳出来了。",
+      "pinyin": "Suīrán jīntiān hěn lěng, dànshì tàiyáng chūlái le.",
+      "vi": "Tuy hôm nay rất lạnh, nhưng mặt trời đã ló ra rồi."
+    },
+    "usageNote": "Đi cặp với 虽然 (虽然……，但是……). Khác tiếng Anh, trong tiếng Trung dùng đồng thời cả 虽然 và 但是 là hoàn toàn chuẩn ngữ pháp!"
+  },
+  {
+    "id": "hsk2-032",
+    "level": "2",
+    "syllabusNo": 32,
+    "officialHeadword": "得",
+    "simplified": "得",
+    "traditional": "得",
+    "pinyin": "de",
+    "numericPinyin": "de5",
+    "hanViet": "Đắc",
+    "pos": "Trợ từ",
+    "meaningVi": "(trợ từ kết cấu đặt sau động từ để nối với bổ ngữ trạng thái, mức độ hoặc khả năng)",
+    "radical": "彳",
+    "unitId": 8,
+    "example": {
+      "zh": "她说汉语说得非常流利。",
+      "pinyin": "Tā shuō Hànyǔ shuō de fēicháng liúlì.",
+      "vi": "Cô ấy nói tiếng Trung vô cùng lưu loát."
+    },
+    "usageNote": "Phân biệt bộ ba 的 / 地 / 得 (cùng đọc thanh nhẹ de): 的 đứng trước danh từ (好看的书), 地 đứng trước động từ (高兴地说), 得 đứng SAU động từ để đánh giá mức độ (跑得很快)."
+  },
+  {
+    "id": "hsk2-033",
+    "level": "2",
+    "syllabusNo": 33,
+    "officialHeadword": "地",
+    "simplified": "地",
+    "traditional": "地",
+    "pinyin": "de",
+    "numericPinyin": "de5",
+    "hanViet": "Địa",
+    "pos": "Trợ từ",
+    "meaningVi": "(trợ từ kết cấu đặt sau tính từ/trạng ngữ và trước động từ)",
+    "radical": "土",
+    "unitId": 8,
+    "example": {
+      "zh": "她高兴地笑着跟我说再见。",
+      "pinyin": "Tā gāoxìng de xiàozhe gēn wǒ shuō zàijiàn.",
+      "vi": "Cô ấy vui vẻ mỉm cười nói lời tạm biệt với tôi."
+    },
+    "usageNote": "Cấu trúc: [Tính từ / Trạng ngữ] + 地 + [Động từ] để mô tả cách thức thực hiện hành động (ví dụ: 认真地学习, 慢慢地走)."
+  },
+  {
+    "id": "hsk2-034",
+    "level": "2",
+    "syllabusNo": 34,
+    "officialHeadword": "等1",
+    "simplified": "等",
+    "traditional": "等",
+    "pinyin": "děng",
+    "numericPinyin": "deng3",
+    "hanViet": "Đẳng",
+    "pos": "Động từ · Giới từ",
+    "meaningVi": "đợi, chờ, chờ đợi; đợi đến khi",
+    "radical": "竹",
+    "unitId": 7,
+    "example": {
+      "zh": "请在这里等我一会儿，我马上回来。",
+      "pinyin": "Qǐng zài zhèlǐ děng wǒ yíhuìr, wǒ mǎshàng huílái.",
+      "vi": "Xin đợi tôi ở đây một lát, tôi quay lại ngay."
+    }
+  },
+  {
+    "id": "hsk2-035",
+    "level": "2",
+    "syllabusNo": 35,
+    "officialHeadword": "地铁",
+    "simplified": "地铁",
+    "traditional": "地鐵",
+    "pinyin": "dì tiě",
+    "numericPinyin": "di4 tie3",
+    "hanViet": "Địa thiết",
+    "pos": "Danh từ",
+    "meaningVi": "tàu điện ngầm",
+    "radical": "土",
+    "unitId": 1,
+    "example": {
+      "zh": "每天早上我坐地铁去公司上班。",
+      "pinyin": "Měitiān zǎoshang wǒ zuò dìtiě qù gōngsī shàngbān.",
+      "vi": "Mỗi sáng tôi đi tàu điện ngầm đến công ty làm việc."
+    }
+  },
+  {
+    "id": "hsk2-036",
+    "level": "2",
+    "syllabusNo": 36,
+    "officialHeadword": "点2",
+    "simplified": "点",
+    "traditional": "點",
+    "pinyin": "diǎn",
+    "numericPinyin": "dian3",
+    "hanViet": "Điểm",
+    "pos": "Động từ · Danh từ · Lượng từ",
+    "meaningVi": "gọi (món ăn, đồ uống); chấm, điểm; bật, châm; một chút",
+    "radical": "灬",
+    "unitId": 3,
+    "example": {
+      "zh": "我们点了两个菜和两碗米饭。",
+      "pinyin": "Wǒmen diǎn le liǎng ge cài hé liǎng wǎn mǐfàn.",
+      "vi": "Chúng tôi đã gọi hai món ăn và hai bát cơm trắng."
+    },
+    "usageNote": "Ở HSK 1, 点1 là lượng từ chỉ \"giờ\" (三点); sang HSK 2, 点2 là động từ \"gọi món\" (点菜, 点咖啡) rất hay dùng ở nhà hàng."
+  },
+  {
+    "id": "hsk2-037",
+    "level": "2",
+    "syllabusNo": 37,
+    "officialHeadword": "懂",
+    "simplified": "懂",
+    "traditional": "懂",
+    "pinyin": "dǒng",
+    "numericPinyin": "dong3",
+    "hanViet": "Đổng",
+    "pos": "Động từ",
+    "meaningVi": "hiểu, hiểu rõ",
+    "radical": "忄",
+    "unitId": 6,
+    "example": {
+      "zh": "老师讲的语法我都听懂了。",
+      "pinyin": "Lǎoshī jiǎng de yǔfǎ wǒ dōu tīngdǒng le.",
+      "vi": "Ngữ pháp thầy cô giảng tôi đều nghe hiểu rồi."
+    },
+    "usageNote": "Rất hay làm bổ ngữ kết quả sau 看 và 听: 看懂 (đọc hiểu), 听懂 (nghe hiểu), 看不懂 (đọc không hiểu), 听不懂 (nghe không hiểu)."
+  },
+  {
+    "id": "hsk2-038",
+    "level": "2",
+    "syllabusNo": 38,
+    "officialHeadword": "动",
+    "simplified": "动",
+    "traditional": "動",
+    "pinyin": "dòng",
+    "numericPinyin": "dong4",
+    "hanViet": "Động",
+    "pos": "Động từ",
+    "meaningVi": "cử động, chuyển động, động đậy",
+    "radical": "力",
+    "unitId": 5,
+    "example": {
+      "zh": "请别动，我给你拍张照片。",
+      "pinyin": "Qǐng bié dòng, wǒ gěi nǐ pāi zhāng zhàopiàn.",
+      "vi": "Xin đừng cử động, tôi chụp cho bạn một bức ảnh."
+    }
+  },
+  {
+    "id": "hsk2-039",
+    "level": "2",
+    "syllabusNo": 39,
+    "officialHeadword": "饭馆",
+    "simplified": "饭馆",
+    "traditional": "飯館",
+    "pinyin": "fàn guǎn",
+    "numericPinyin": "fan4 guan3",
+    "hanViet": "Phạn quán",
+    "pos": "Danh từ",
+    "meaningVi": "quán ăn, nhà hàng",
+    "radical": "饣",
+    "classifiers": [
+      "家"
+    ],
+    "unitId": 3,
+    "example": {
+      "zh": "学校旁边新开了一家中国饭馆。",
+      "pinyin": "Xuéxiào pángbiān xīn kāi le yì jiā Zhōngguó fànguǎn.",
+      "vi": "Bên cạnh trường mới mở một quán ăn Trung Quốc."
+    }
+  },
+  {
+    "id": "hsk2-040",
+    "level": "2",
+    "syllabusNo": 40,
+    "officialHeadword": "飞",
+    "simplified": "飞",
+    "traditional": "飛",
+    "pinyin": "fēi",
+    "numericPinyin": "fei1",
+    "hanViet": "Phi",
+    "pos": "Động từ",
+    "meaningVi": "bay",
+    "radical": "飞",
+    "unitId": 1,
+    "example": {
+      "zh": "小鸟在树上飞来飞去。",
+      "pinyin": "Xiǎoniǎo zài shù shàng fēilái fēiqù.",
+      "vi": "Chim nhỏ bay qua bay lại trên cây."
+    }
+  },
+  {
+    "id": "hsk2-041",
+    "level": "2",
+    "syllabusNo": 41,
+    "officialHeadword": "高",
+    "simplified": "高",
+    "traditional": "高",
+    "pinyin": "gāo",
+    "numericPinyin": "gao1",
+    "hanViet": "Cao",
+    "pos": "Tính từ · Danh từ",
+    "meaningVi": "cao (chiều cao, trình độ, mức độ)",
+    "radical": "高",
+    "unitId": 4,
+    "example": {
+      "zh": "我弟弟今年长高了很多。",
+      "pinyin": "Wǒ dìdi jīnnián zhǎnggāo le hěn duō.",
+      "vi": "Năm nay em trai tôi cao lên rất nhiều."
+    }
+  },
+  {
+    "id": "hsk2-042",
+    "level": "2",
+    "syllabusNo": 42,
+    "officialHeadword": "高中",
+    "simplified": "高中",
+    "traditional": "高中",
+    "pinyin": "gāo zhōng",
+    "numericPinyin": "gao1 zhong1",
+    "hanViet": "Cao trung",
+    "pos": "Danh từ",
+    "meaningVi": "trường trung học phổ thông, cấp 3",
+    "radical": "高",
+    "unitId": 6,
+    "example": {
+      "zh": "妹妹今年上高中一年级。",
+      "pinyin": "Mèimei jīnnián shàng gāozhōng yī niánjí.",
+      "vi": "Năm nay em gái học lớp 10 (năm nhất cấp 3)."
+    }
+  },
+  {
+    "id": "hsk2-043",
+    "level": "2",
+    "syllabusNo": 43,
+    "officialHeadword": "告诉",
+    "simplified": "告诉",
+    "traditional": "告訴",
+    "pinyin": "gào su",
+    "numericPinyin": "gao4 su5",
+    "hanViet": "Cáo tố",
+    "pos": "Động từ",
+    "meaningVi": "nói cho biết, bảo, thông báo",
+    "radical": "口",
+    "unitId": 7,
+    "example": {
+      "zh": "请告诉我你的手机号码。",
+      "pinyin": "Qǐng gàosu wǒ nǐ de shǒujī hàomǎ.",
+      "vi": "Xin hãy cho tôi biết số điện thoại di động của bạn."
+    },
+    "usageNote": "告诉 là động từ hai tân ngữ: 告诉 + [ai] + [điều gì] (告诉他这件事), KHÔNG thêm 给 thành 告诉给他."
+  },
+  {
+    "id": "hsk2-044",
+    "level": "2",
+    "syllabusNo": 44,
+    "officialHeadword": "个子",
+    "simplified": "个子",
+    "traditional": "個子",
+    "pinyin": "gè zi",
+    "numericPinyin": "ge4 zi5",
+    "hanViet": "Cá tử",
+    "pos": "Danh từ",
+    "meaningVi": "vóc dáng, chiều cao (của người)",
+    "radical": "人",
+    "unitId": 2,
+    "example": {
+      "zh": "那个打篮球的男孩儿个子很高。",
+      "pinyin": "Nàge dǎ lánqiú de nánháir gèzi hěn gāo.",
+      "vi": "Cậu bé chơi bóng rổ kia dáng người rất cao."
+    }
+  },
+  {
+    "id": "hsk2-045",
+    "level": "2",
+    "syllabusNo": 45,
+    "officialHeadword": "跟",
+    "simplified": "跟",
+    "traditional": "跟",
+    "pinyin": "gēn",
+    "numericPinyin": "gen1",
+    "hanViet": "Cân",
+    "pos": "Giới từ · Liên từ · Danh từ · Động từ",
+    "meaningVi": "với, cùng với; đi theo, theo sau",
+    "radical": "足",
+    "unitId": 8,
+    "example": {
+      "zh": "周末我跟朋友一起去商场买东西。",
+      "pinyin": "Zhōumò wǒ gēn péngyou yìqǐ qù shāngchǎng mǎi dōngxi.",
+      "vi": "Cuối tuần tôi cùng bạn đi trung tâm thương mại mua sắm."
+    },
+    "usageNote": "Rất thường dùng trong cấu trúc A 跟 B 一起 + Động từ (A cùng B làm gì) hoặc A 跟 B 一样 (A giống B)."
+  },
+  {
+    "id": "hsk2-046",
+    "level": "2",
+    "syllabusNo": 46,
+    "officialHeadword": "公交车",
+    "simplified": "公交车",
+    "traditional": "公交車",
+    "pinyin": "gōng jiāo chē",
+    "numericPinyin": "gong1 jiao1 che1",
+    "hanViet": "Công giao xa",
+    "pos": "Danh từ",
+    "meaningVi": "xe buýt (giao thông công cộng)",
+    "radical": "八",
+    "classifiers": [
+      "辆"
+    ],
+    "unitId": 1,
+    "example": {
+      "zh": "坐公交车去商场非常方便。",
+      "pinyin": "Zuò gōngjiāochē qù shāngchǎng fēicháng fāngbiàn.",
+      "vi": "Đi xe buýt đến trung tâm thương mại rất tiện lợi."
+    }
+  },
+  {
+    "id": "hsk2-047",
+    "level": "2",
+    "syllabusNo": 47,
+    "officialHeadword": "过",
+    "simplified": "过",
+    "traditional": "過",
+    "pinyin": "guò",
+    "numericPinyin": "guo4",
+    "hanViet": "Quá",
+    "pos": "Động từ",
+    "meaningVi": "qua, băng qua; đón (Tết, sinh nhật); trải qua (thời gian)",
+    "radical": "辶",
+    "unitId": 8,
+    "example": {
+      "zh": "明天是我妈妈的生日，我们一起给她过生日。",
+      "pinyin": "Míngtiān shì wǒ māma de shēngrì, wǒmen yìqǐ gěi tā guò shēngrì.",
+      "vi": "Ngày mai là sinh nhật mẹ tôi, chúng tôi cùng nhau mừng sinh nhật cho mẹ."
+    },
+    "usageNote": "Đọc thanh 4 (guò) khi là động từ (\"đi qua / đón sinh nhật / đón Tết\": 过马路, 过生日, 过年), khác với trợ từ thanh nhẹ guo (từng làm gì)."
+  },
+  {
+    "id": "hsk2-048",
+    "level": "2",
+    "syllabusNo": 48,
+    "officialHeadword": "过来",
+    "simplified": "过来",
+    "traditional": "過來",
+    "pinyin": "guò lái",
+    "numericPinyin": "guo4 lai2",
+    "hanViet": "Quá lai",
+    "pos": "Động từ",
+    "meaningVi": "qua đây, lại đây (hướng về phía người nói)",
+    "radical": "辶",
+    "unitId": 3,
+    "example": {
+      "zh": "请过来一下，我给你介绍一位新朋友。",
+      "pinyin": "Qǐng guòlái yíxià, wǒ gěi nǐ jièshào yí wèi xīn péngyou.",
+      "vi": "Xin lại đây một lát, tôi giới thiệu cho bạn một người bạn mới."
+    }
+  },
+  {
+    "id": "hsk2-049",
+    "level": "2",
+    "syllabusNo": 49,
+    "officialHeadword": "过年",
+    "simplified": "过年",
+    "traditional": "過年",
+    "pinyin": "guò nián",
+    "numericPinyin": "guo4 nian2",
+    "hanViet": "Quá niên",
+    "pos": "Động từ",
+    "meaningVi": "đón Tết, ăn Tết Nguyên Đán",
+    "radical": "辶",
+    "unitId": 1,
+    "example": {
+      "zh": "今年过年我打算回老家看爷爷奶奶。",
+      "pinyin": "Jīnnián guònián wǒ dǎsuàn huí lǎojiā kàn yéye nǎinai.",
+      "vi": "Tết năm nay tôi dự định về quê thăm ông bà nội."
+    }
+  },
+  {
+    "id": "hsk2-050",
+    "level": "2",
+    "syllabusNo": 50,
+    "officialHeadword": "过去1",
+    "simplified": "过去",
+    "traditional": "過去",
+    "pinyin": "guò qù",
+    "numericPinyin": "guo4 qu4",
+    "hanViet": "Quá khứ",
+    "pos": "Động từ",
+    "meaningVi": "đi qua, sang bên kia (rời xa người nói); trôi qua (thời gian)",
+    "radical": "辶",
+    "unitId": 3,
+    "example": {
+      "zh": "你先过去，我拿完东西马上就来。",
+      "pinyin": "Nǐ xiān guòqù, wǒ náwán dōngxi mǎshàng jiù lái.",
+      "vi": "Bạn cứ sang bên kia trước đi, tôi lấy xong đồ sẽ đến ngay."
+    }
+  },
+  {
+    "id": "hsk2-051",
+    "level": "2",
+    "syllabusNo": 51,
+    "officialHeadword": "过",
+    "simplified": "过",
+    "traditional": "過",
+    "pinyin": "guo",
+    "numericPinyin": "guo5",
+    "hanViet": "Quá",
+    "pos": "Trợ từ",
+    "meaningVi": "từng, đã từng (trợ từ động thái biểu thị kinh nghiệm trong quá khứ)",
+    "radical": "辶",
+    "unitId": 8,
+    "example": {
+      "zh": "我吃过北京烤鸭，非常好吃。",
+      "pinyin": "Wǒ chīguo Běijīng kǎoyā, fēicháng hǎochī.",
+      "vi": "Tôi đã từng ăn vịt quay Bắc Kinh, vô cùng ngon."
+    },
+    "usageNote": "Phân biệt 过 và 了: Động từ + 过 nhấn mạnh trải nghiệm đã từng xảy ra và kết thúc trong quá khứ (phủ định là 没 + Động từ + 过: 我没去过上海 — giữ nguyên 过!)."
+  },
+  {
+    "id": "hsk2-052",
+    "level": "2",
+    "syllabusNo": 52,
+    "officialHeadword": "还是",
+    "simplified": "还是",
+    "traditional": "還是",
+    "pinyin": "hái shi",
+    "numericPinyin": "hai2 shi5",
+    "hanViet": "Hoàn thị",
+    "pos": "Phó từ · Liên từ",
+    "meaningVi": "hay là (dùng trong câu hỏi lựa chọn); vẫn, vẫn còn; tốt hơn là",
+    "radical": "辶",
+    "unitId": 8,
+    "example": {
+      "zh": "你喜欢喝红茶还是绿茶？",
+      "pinyin": "Nǐ xǐhuan hē hóngchá háishi lǜchá?",
+      "vi": "Bạn thích uống trà đen hay trà xanh?"
+    },
+    "usageNote": "Trong câu hỏi lựa chọn (A hay B?), LUÔN dùng 还是 (không dùng 或者). Cuối câu đã có 还是 thì KHÔNG thêm 吗."
+  },
+  {
+    "id": "hsk2-053",
+    "level": "2",
+    "syllabusNo": 53,
+    "officialHeadword": "黑色",
+    "simplified": "黑色",
+    "traditional": "黑色",
+    "pinyin": "hēi sè",
+    "numericPinyin": "hei1 se4",
+    "hanViet": "Hắc sắc",
+    "pos": "Danh từ",
+    "meaningVi": "màu đen",
+    "radical": "黑",
+    "unitId": 4,
+    "example": {
+      "zh": "爸爸买了一条黑色的裤子。",
+      "pinyin": "Bàba mǎi le yì tiáo hēisè de kùzi.",
+      "vi": "Bố đã mua một chiếc quần màu đen."
+    }
+  },
+  {
+    "id": "hsk2-054",
+    "level": "2",
+    "syllabusNo": 54,
+    "officialHeadword": "红茶",
+    "simplified": "红茶",
+    "traditional": "紅茶",
+    "pinyin": "hóng chá",
+    "numericPinyin": "hong2 cha2",
+    "hanViet": "Hồng trà",
+    "pos": "Danh từ",
+    "meaningVi": "trà đen, hồng trà",
+    "radical": "纟",
+    "classifiers": [
+      "杯",
+      "壶"
+    ],
+    "unitId": 3,
+    "example": {
+      "zh": "冬天喝一杯热红茶很舒服。",
+      "pinyin": "Dōngtiān hē yì bēi rè hóngchá hěn shūfu.",
+      "vi": "Mùa đông uống một cốc hồng trà nóng rất dễ chịu."
+    },
+    "usageNote": "Lưu ý: 红茶 trong tiếng Trung chính là \"black tea / trà đen\" (gọi là hồng trà vì nước trà pha ra có màu đỏ nâu)."
+  },
+  {
+    "id": "hsk2-055",
+    "level": "2",
+    "syllabusNo": 55,
+    "officialHeadword": "红色",
+    "simplified": "红色",
+    "traditional": "紅色",
+    "pinyin": "hóng sè",
+    "numericPinyin": "hong2 se4",
+    "hanViet": "Hồng sắc",
+    "pos": "Danh từ",
+    "meaningVi": "màu đỏ",
+    "radical": "纟",
+    "unitId": 4,
+    "example": {
+      "zh": "过年的时候，大家都喜欢穿红色的衣服。",
+      "pinyin": "Guònián de shíhou, dàjiā dōu xǐhuan chuān hóngsè de yīfu.",
+      "vi": "Dịp Tết, mọi người đều thích mặc quần áo màu đỏ."
+    }
+  },
+  {
+    "id": "hsk2-056",
+    "level": "2",
+    "syllabusNo": 56,
+    "officialHeadword": "后面",
+    "simplified": "后面",
+    "traditional": "後面",
+    "pinyin": "hòu miàn",
+    "numericPinyin": "hou4 mian4",
+    "hanViet": "Hậu diện",
+    "pos": "Danh từ",
+    "meaningVi": "phía sau, đằng sau",
+    "radical": "口",
+    "unitId": 7,
+    "example": {
+      "zh": "药店在医院后面。",
+      "pinyin": "Yàodiàn zài yīyuàn hòumiàn.",
+      "vi": "Hiệu thuốc ở phía sau bệnh viện."
+    }
+  },
+  {
+    "id": "hsk2-057",
+    "level": "2",
+    "syllabusNo": 57,
+    "officialHeadword": "花1",
+    "simplified": "花",
+    "traditional": "花",
+    "pinyin": "huā",
+    "numericPinyin": "hua1",
+    "hanViet": "Hoa",
+    "pos": "Động từ",
+    "meaningVi": "tiêu (tiền), tốn, dành (thời gian, công sức)",
+    "radical": "艹",
+    "unitId": 4,
+    "example": {
+      "zh": "买这张机票花了我两千块钱。",
+      "pinyin": "Mǎi zhè zhāng jīpiào huā le wǒ liǎng qiān kuài qián.",
+      "vi": "Mua tấm vé máy bay này tốn của tôi hai nghìn tệ."
+    },
+    "usageNote": "Chú ý phân biệt 花1 (động từ: 花钱 tiêu tiền, 花时间 tốn thời gian) với 花2 (danh từ: bông hoa)."
+  },
+  {
+    "id": "hsk2-058",
+    "level": "2",
+    "syllabusNo": 58,
+    "officialHeadword": "花2",
+    "simplified": "花",
+    "traditional": "花",
+    "pinyin": "huā",
+    "numericPinyin": "hua1",
+    "hanViet": "Hoa",
+    "pos": "Danh từ · Tính từ",
+    "meaningVi": "hoa, bông hoa; nhiều màu sắc, hoa văn",
+    "radical": "艹",
+    "unitId": 5,
+    "example": {
+      "zh": "我给妈妈买了一束很漂亮的花。",
+      "pinyin": "Wǒ gěi māma mǎi le yí shù hěn piàoliang de huā.",
+      "vi": "Tôi đã mua tặng mẹ một bó hoa rất đẹp."
+    }
+  },
+  {
+    "id": "hsk2-059",
+    "level": "2",
+    "syllabusNo": 59,
+    "officialHeadword": "画",
+    "simplified": "画",
+    "traditional": "畫",
+    "pinyin": "huà",
+    "numericPinyin": "hua4",
+    "hanViet": "Họa",
+    "pos": "Động từ · Danh từ",
+    "meaningVi": "vẽ; bức tranh, hội họa",
+    "radical": "田",
+    "classifiers": [
+      "幅",
+      "张"
+    ],
+    "unitId": 5,
+    "example": {
+      "zh": "妹妹很喜欢画小猫和小鸟。",
+      "pinyin": "Mèimei hěn xǐhuan huà xiǎomāo hé xiǎoniǎo.",
+      "vi": "Em gái rất thích vẽ mèo nhỏ và chim nhỏ."
+    }
+  },
+  {
+    "id": "hsk2-060",
+    "level": "2",
+    "syllabusNo": 60,
+    "officialHeadword": "坏",
+    "simplified": "坏",
+    "traditional": "壞",
+    "pinyin": "huài",
+    "numericPinyin": "huai4",
+    "hanViet": "Hoại",
+    "pos": "Tính từ",
+    "meaningVi": "hỏng, hư; xấu, ôi thiu",
+    "radical": "土",
+    "unitId": 3,
+    "example": {
+      "zh": "我的旧手机坏了，需要买一部新的。",
+      "pinyin": "Wǒ de jiù shǒujī huài le, xūyào mǎi yí bù xīn de.",
+      "vi": "Chiếc điện thoại cũ của tôi hỏng rồi, cần mua một chiếc mới."
+    }
+  },
+  {
+    "id": "hsk2-061",
+    "level": "2",
+    "syllabusNo": 61,
+    "officialHeadword": "回来",
+    "simplified": "回来",
+    "traditional": "回來",
+    "pinyin": "huí lái",
+    "numericPinyin": "hui2 lai2",
+    "hanViet": "Hồi lai",
+    "pos": "Động từ",
+    "meaningVi": "quay về, trở về (về phía người nói)",
+    "radical": "囗",
+    "unitId": 3,
+    "example": {
+      "zh": "爸爸晚上七点才能从公司回来。",
+      "pinyin": "Bàba wǎnshang qī diǎn cái néng cóng gōngsī huílái.",
+      "vi": "Bảy giờ tối bố mới có thể từ công ty về tới nhà."
+    },
+    "usageNote": "Phân biệt 回来 và 回去: nếu người nói đang ở nhà thì hỏi bạn \"你什么时候回来？\" (Khi nào bạn về nhà?), còn nếu hai người đang ở ngoài trường thì nói \"我先回去了\" (Tôi về trước đây)."
+  },
+  {
+    "id": "hsk2-062",
+    "level": "2",
+    "syllabusNo": 62,
+    "officialHeadword": "回去",
+    "simplified": "回去",
+    "traditional": "回去",
+    "pinyin": "huí qù",
+    "numericPinyin": "hui2 qu4",
+    "hanViet": "Hồi khứ",
+    "pos": "Động từ",
+    "meaningVi": "quay về, trở về (rời xa vị trí người nói)",
+    "radical": "囗",
+    "unitId": 3,
+    "example": {
+      "zh": "天快黑了，我们早点儿回去吧。",
+      "pinyin": "Tiān kuài hēi le, wǒmen zǎodiǎnr huíqù ba.",
+      "vi": "Trời sắp tối rồi, chúng ta về sớm chút nhé."
+    }
+  },
+  {
+    "id": "hsk2-063",
+    "level": "2",
+    "syllabusNo": 63,
+    "officialHeadword": "机场",
+    "simplified": "机场",
+    "traditional": "機場",
+    "pinyin": "jī chǎng",
+    "numericPinyin": "ji1 chang3",
+    "hanViet": "Cơ trường",
+    "pos": "Danh từ",
+    "meaningVi": "sân bay, phi trường",
+    "radical": "木",
+    "classifiers": [
+      "家",
+      "处"
+    ],
+    "unitId": 1,
+    "example": {
+      "zh": "我们坐地铁去机场，大概需要四十分钟。",
+      "pinyin": "Wǒmen zuò dìtiě qù jīchǎng, dàgài xūyào sìshí fēnzhōng.",
+      "vi": "Chúng tôi đi tàu điện ngầm ra sân bay, mất khoảng bốn mươi phút."
+    }
+  },
+  {
+    "id": "hsk2-064",
+    "level": "2",
+    "syllabusNo": 64,
+    "officialHeadword": "机票",
+    "simplified": "机票",
+    "traditional": "機票",
+    "pinyin": "jī piào",
+    "numericPinyin": "ji1 piao4",
+    "hanViet": "Cơ phiếu",
+    "pos": "Danh từ",
+    "meaningVi": "vé máy bay",
+    "radical": "木",
+    "classifiers": [
+      "张"
+    ],
+    "unitId": 1,
+    "example": {
+      "zh": "我已经买好了下个月去北京的机票。",
+      "pinyin": "Wǒ yǐjīng mǎihǎo le xià ge yuè qù Běijīng de jīpiào.",
+      "vi": "Tôi đã mua xong vé máy bay đi Bắc Kinh vào tháng sau rồi."
+    }
+  },
+  {
+    "id": "hsk2-065",
+    "level": "2",
+    "syllabusNo": 65,
+    "officialHeadword": "记得",
+    "simplified": "记得",
+    "traditional": "記得",
+    "pinyin": "jì de",
+    "numericPinyin": "ji4 de5",
+    "hanViet": "Ký đắc",
+    "pos": "Động từ",
+    "meaningVi": "nhớ, vẫn còn nhớ",
+    "radical": "讠",
+    "unitId": 6,
+    "example": {
+      "zh": "你还记得我们第一次见面的时候吗？",
+      "pinyin": "Nǐ hái jìde wǒmen dì-yī cì jiànmiàn de shíhou ma?",
+      "vi": "Bạn vẫn còn nhớ lúc chúng ta gặp nhau lần đầu chứ?"
+    },
+    "usageNote": "Phủ định là 不记得 (không nhớ), trái nghĩa trực tiếp với 忘 (quên)."
+  },
+  {
+    "id": "hsk2-066",
+    "level": "2",
+    "syllabusNo": 66,
+    "officialHeadword": "间",
+    "simplified": "间",
+    "traditional": "間",
+    "pinyin": "jiān",
+    "numericPinyin": "jian1",
+    "hanViet": "Gian",
+    "pos": "Lượng từ · Danh từ",
+    "meaningVi": "gian, căn (lượng từ cho phòng ốc, lớp học); giữa, khoảng",
+    "radical": "门",
+    "unitId": 4,
+    "example": {
+      "zh": "这间教室很大，能坐五十个人。",
+      "pinyin": "Zhè jiān jiàoshì hěn dà, néng zuò wǔshí ge rén.",
+      "vi": "Phòng học này rất rộng, có thể ngồi được năm mươi người."
+    }
+  },
+  {
+    "id": "hsk2-067",
+    "level": "2",
+    "syllabusNo": 67,
+    "officialHeadword": "教",
+    "simplified": "教",
+    "traditional": "教",
+    "pinyin": "jiāo",
+    "numericPinyin": "jiao1",
+    "hanViet": "Giáo",
+    "pos": "Động từ",
+    "meaningVi": "dạy, giảng dạy",
+    "radical": "攵",
+    "unitId": 6,
+    "example": {
+      "zh": "王老师教我们汉语已经三年了。",
+      "pinyin": "Wáng lǎoshī jiāo wǒmen Hànyǔ yǐjīng sān nián le.",
+      "vi": "Thầy Vương dạy tiếng Trung cho chúng tôi đã ba năm rồi."
+    },
+    "usageNote": "Khi đứng độc lập làm động từ \"dạy\", đọc thanh 1 là jiāo (教汉语); còn trong từ ghép như 教室 (phòng học) đọc thanh 4 là jiào. Cấu trúc hai tân ngữ: 教 + [ai] + [môn gì]."
+  },
+  {
+    "id": "hsk2-068",
+    "level": "2",
+    "syllabusNo": 68,
+    "officialHeadword": "教室",
+    "simplified": "教室",
+    "traditional": "教室",
+    "pinyin": "jiào shì",
+    "numericPinyin": "jiao4 shi4",
+    "hanViet": "Giáo thất",
+    "pos": "Danh từ",
+    "meaningVi": "phòng học, lớp học",
+    "radical": "攵",
+    "classifiers": [
+      "间"
+    ],
+    "unitId": 6,
+    "example": {
+      "zh": "同学们已经在教室里等老师了。",
+      "pinyin": "Tóngxuémen yǐjīng zài jiàoshì lǐ děng lǎoshī le.",
+      "vi": "Các bạn học đã đợi thầy cô trong phòng học rồi."
+    }
+  },
+  {
+    "id": "hsk2-069",
+    "level": "2",
+    "syllabusNo": 69,
+    "officialHeadword": "介绍",
+    "simplified": "介绍",
+    "traditional": "介紹",
+    "pinyin": "jiè shào",
+    "numericPinyin": "jie4 shao4",
+    "hanViet": "Giới thiệu",
+    "pos": "Động từ",
+    "meaningVi": "giới thiệu",
+    "radical": "人",
+    "unitId": 7,
+    "example": {
+      "zh": "我来给大家介绍一下我的新同学。",
+      "pinyin": "Wǒ lái gěi dàjiā jièshào yíxià wǒ de xīn tóngxué.",
+      "vi": "Để tôi giới thiệu với mọi người một chút về bạn học mới của tôi."
+    }
+  },
+  {
+    "id": "hsk2-070",
+    "level": "2",
+    "syllabusNo": 70,
+    "officialHeadword": "进",
+    "simplified": "进",
+    "traditional": "進",
+    "pinyin": "jìn",
+    "numericPinyin": "jin4",
+    "hanViet": "Tiến",
+    "pos": "Động từ",
+    "meaningVi": "vào, đi vào; tiến lên",
+    "radical": "辶",
+    "unitId": 3,
+    "example": {
+      "zh": "请进！外面很冷，快进来喝杯热茶吧。",
+      "pinyin": "Qǐng jìn! Wàimian hěn lěng, kuài jìnlái hē bēi rèchá ba.",
+      "vi": "Mời vào! Bên ngoài rất lạnh, mau vào uống tách trà nóng đi."
+    }
+  },
+  {
+    "id": "hsk2-071",
+    "level": "2",
+    "syllabusNo": 71,
+    "officialHeadword": "近",
+    "simplified": "近",
+    "traditional": "近",
+    "pinyin": "jìn",
+    "numericPinyin": "jin4",
+    "hanViet": "Cận",
+    "pos": "Tính từ",
+    "meaningVi": "gần (khoảng cách hoặc quan hệ)",
+    "radical": "辶",
+    "unitId": 1,
+    "example": {
+      "zh": "这家酒店离地铁站非常近。",
+      "pinyin": "Zhè jiā jiǔdiàn lí dìtiězhàn fēicháng jìn.",
+      "vi": "Khách sạn này rất gần ga tàu điện ngầm."
+    }
+  },
+  {
+    "id": "hsk2-072",
+    "level": "2",
+    "syllabusNo": 72,
+    "officialHeadword": "进来",
+    "simplified": "进来",
+    "traditional": "進來",
+    "pinyin": "jìn lái",
+    "numericPinyin": "jin4 lai2",
+    "hanViet": "Tiến lai",
+    "pos": "Động từ",
+    "meaningVi": "đi vào đây (hướng về phía người nói đang ở bên trong)",
+    "radical": "辶",
+    "unitId": 3,
+    "example": {
+      "zh": "门开着呢，你直接进来吧。",
+      "pinyin": "Mén kāizhe ne, nǐ zhíjiē jìnlái ba.",
+      "vi": "Cửa đang mở đấy, bạn cứ đi thẳng vào đi."
+    }
+  },
+  {
+    "id": "hsk2-073",
+    "level": "2",
+    "syllabusNo": 73,
+    "officialHeadword": "进去",
+    "simplified": "进去",
+    "traditional": "進去",
+    "pinyin": "jìn qù",
+    "numericPinyin": "jin4 qu4",
+    "hanViet": "Tiến khứ",
+    "pos": "Động từ",
+    "meaningVi": "đi vào trong (rời xa người nói đang ở bên ngoài)",
+    "radical": "辶",
+    "unitId": 3,
+    "example": {
+      "zh": "电影快要开始了，我们快进去吧。",
+      "pinyin": "Diànyǐng kuàiyào kāishǐ le, wǒmen kuài jìnqù ba.",
+      "vi": "Phim sắp chiếu rồi, chúng ta mau đi vào trong thôi."
+    }
+  },
+  {
+    "id": "hsk2-074",
+    "level": "2",
+    "syllabusNo": 74,
+    "officialHeadword": "经常",
+    "simplified": "经常",
+    "traditional": "經常",
+    "pinyin": "jīng cháng",
+    "numericPinyin": "jing1 chang2",
+    "hanViet": "Kinh thường",
+    "pos": "Phó từ",
+    "meaningVi": "thường xuyên, hay, thường",
+    "radical": "纟",
+    "unitId": 6,
+    "example": {
+      "zh": "我经常在周末去公园跑步。",
+      "pinyin": "Wǒ jīngcháng zài zhōumò qù gōngyuán pǎobù.",
+      "vi": "Tôi thường xuyên đi công viên chạy bộ vào cuối tuần."
+    }
+  },
+  {
+    "id": "hsk2-075",
+    "level": "2",
+    "syllabusNo": 75,
+    "officialHeadword": "酒店",
+    "simplified": "酒店",
+    "traditional": "酒店",
+    "pinyin": "jiǔ diàn",
+    "numericPinyin": "jiu3 dian4",
+    "hanViet": "Tửu điếm",
+    "pos": "Danh từ",
+    "meaningVi": "khách sạn",
+    "radical": "酉",
+    "unitId": 1,
+    "example": {
+      "zh": "我们住的酒店非常干净、舒服。",
+      "pinyin": "Wǒmen zhù de jiǔdiàn fēicháng gānjìng, shūfu.",
+      "vi": "Khách sạn chúng tôi ở rất sạch sẽ và thoải mái."
+    }
+  },
+  {
+    "id": "hsk2-076",
+    "level": "2",
+    "syllabusNo": 76,
+    "officialHeadword": "就",
+    "simplified": "就",
+    "traditional": "就",
+    "pinyin": "jiù",
+    "numericPinyin": "jiu4",
+    "hanViet": "Tựu",
+    "pos": "Phó từ · Giới từ",
+    "meaningVi": "liền, ngay, thì; đã (sớm/nhanh); chính là; chỉ",
+    "radical": "尢",
+    "unitId": 8,
+    "example": {
+      "zh": "下课后，我就回家做饭。",
+      "pinyin": "Xiàkè hòu, wǒ jiù huí jiā zuòfàn.",
+      "vi": "Tan học xong là tôi về nhà nấu cơm ngay."
+    },
+    "usageNote": "Từ đa năng cực quan trọng ở HSK 2: ① nhấn mạnh sự việc diễn ra sớm/nhanh (他七点就来了 = Mới 7 giờ anh ấy đã đến rồi); ② nối hai hành động liên tiếp (吃完饭就去); ③ nhấn mạnh địa điểm ngay gần (就在前面 = ở ngay phía trước)."
+  },
+  {
+    "id": "hsk2-077",
+    "level": "2",
+    "syllabusNo": 77,
+    "officialHeadword": "咖啡",
+    "simplified": "咖啡",
+    "traditional": "咖啡",
+    "pinyin": "kā fēi",
+    "numericPinyin": "ka1 fei1",
+    "hanViet": "Ca phê",
+    "pos": "Danh từ",
+    "meaningVi": "cà phê",
+    "radical": "口",
+    "classifiers": [
+      "杯"
+    ],
+    "unitId": 3,
+    "example": {
+      "zh": "早上喝一杯咖啡能让我更有精神。",
+      "pinyin": "Zǎoshang hē yì bēi kāfēi néng ràng wǒ gèng yǒu jīngshen.",
+      "vi": "Buổi sáng uống một cốc cà phê giúp tôi tỉnh táo hơn."
+    }
+  },
+  {
+    "id": "hsk2-078",
+    "level": "2",
+    "syllabusNo": 78,
+    "officialHeadword": "开始",
+    "simplified": "开始",
+    "traditional": "開始",
+    "pinyin": "kāi shǐ",
+    "numericPinyin": "kai1 shi3",
+    "hanViet": "Khai thủy",
+    "pos": "Động từ · Danh từ",
+    "meaningVi": "bắt đầu; lúc đầu, sự khởi đầu",
+    "radical": "廾",
+    "classifiers": [
+      "个"
+    ],
+    "unitId": 6,
+    "example": {
+      "zh": "考试上午九点准时开始。",
+      "pinyin": "Kǎoshì shàngwǔ jiǔ diǎn zhǔnshí kāishǐ.",
+      "vi": "Kỳ thi bắt đầu đúng chín giờ sáng."
+    }
+  },
+  {
+    "id": "hsk2-079",
+    "level": "2",
+    "syllabusNo": 79,
+    "officialHeadword": "开学",
+    "simplified": "开学",
+    "traditional": "開學",
+    "pinyin": "kāi xué",
+    "numericPinyin": "kai1 xue2",
+    "hanViet": "Khai học",
+    "pos": "Động từ",
+    "meaningVi": "khai giảng, bắt đầu năm học / học kỳ mới",
+    "radical": "廾",
+    "unitId": 6,
+    "example": {
+      "zh": "我们学校九月一号开学。",
+      "pinyin": "Wǒmen xuéxiào jiǔ yuè yī hào kāixué.",
+      "vi": "Trường chúng tôi khai giảng vào ngày 1 tháng 9."
+    }
+  },
+  {
+    "id": "hsk2-080",
+    "level": "2",
+    "syllabusNo": 80,
+    "officialHeadword": "考",
+    "simplified": "考",
+    "traditional": "攷",
+    "pinyin": "kǎo",
+    "numericPinyin": "kao3",
+    "hanViet": "Khảo",
+    "pos": "Động từ",
+    "meaningVi": "thi, kiểm tra",
+    "radical": "耂",
+    "unitId": 6,
+    "example": {
+      "zh": "这次汉语考试我考得还不错。",
+      "pinyin": "Zhè cì Hànyǔ kǎoshì wǒ kǎo de hái búcuò.",
+      "vi": "Kỳ thi tiếng Trung lần này tôi thi cũng khá ổn."
+    }
+  },
+  {
+    "id": "hsk2-081",
+    "level": "2",
+    "syllabusNo": 81,
+    "officialHeadword": "考试",
+    "simplified": "考试",
+    "traditional": "考試",
+    "pinyin": "kǎo shì",
+    "numericPinyin": "kao3 shi4",
+    "hanViet": "Khảo thí",
+    "pos": "Động từ · Danh từ",
+    "meaningVi": "thi, kiểm tra; kỳ thi, bài thi",
+    "radical": "耂",
+    "classifiers": [
+      "次"
+    ],
+    "unitId": 6,
+    "example": {
+      "zh": "下个星期五我们有汉语考试。",
+      "pinyin": "Xià ge xīngqīwǔ wǒmen yǒu Hànyǔ kǎoshì.",
+      "vi": "Thứ Sáu tuần sau chúng tôi có kỳ thi tiếng Trung."
+    }
+  },
+  {
+    "id": "hsk2-082",
+    "level": "2",
+    "syllabusNo": 82,
+    "officialHeadword": "可能",
+    "simplified": "可能",
+    "traditional": "可能",
+    "pinyin": "kě néng",
+    "numericPinyin": "ke3 neng2",
+    "hanViet": "Khả năng",
+    "pos": "Tính từ · Danh từ · Động từ",
+    "meaningVi": "có thể, có lẽ, có khả năng",
+    "radical": "口",
+    "classifiers": [
+      "个"
+    ],
+    "unitId": 8,
+    "example": {
+      "zh": "天阴了，下午可能会下雨。",
+      "pinyin": "Tiān yīn le, xiàwǔ kěnéng huì xiàyǔ.",
+      "vi": "Trời âm u rồi, chiều nay có thể sẽ mưa."
+    },
+    "usageNote": "可能 biểu thị phỏng đoán xác suất (\"có lẽ, có thể sẽ\"), khác với 可以 (xin phép/được phép) và 能 (có năng lực)."
+  },
+  {
+    "id": "hsk2-083",
+    "level": "2",
+    "syllabusNo": 83,
+    "officialHeadword": "裤子",
+    "simplified": "裤子",
+    "traditional": "袴子",
+    "pinyin": "kù zi",
+    "numericPinyin": "ku4 zi5",
+    "hanViet": "Khố tử",
+    "pos": "Danh từ",
+    "meaningVi": "cái quần",
+    "radical": "衤",
+    "unitId": 4,
+    "example": {
+      "zh": "这条裤子的颜色我非常喜欢。",
+      "pinyin": "Zhè tiáo kùzi de yánsè wǒ fēicháng xǐhuan.",
+      "vi": "Màu sắc của chiếc quần này tôi rất thích."
+    },
+    "usageNote": "Lượng từ của 裤子 là 条 (一条裤子), còn áo dùng 件 (一件衣服)."
+  },
+  {
+    "id": "hsk2-084",
+    "level": "2",
+    "syllabusNo": 84,
+    "officialHeadword": "快",
+    "simplified": "快",
+    "traditional": "快",
+    "pinyin": "kuài",
+    "numericPinyin": "kuai4",
+    "hanViet": "Khoái",
+    "pos": "Tính từ · Phó từ",
+    "meaningVi": "nhanh, mau; sắp, sắp sửa",
+    "radical": "忄",
+    "unitId": 4,
+    "example": {
+      "zh": "坐高铁比坐普通火车快得多。",
+      "pinyin": "Zuò gāotiě bǐ zuò pǔtōng huǒchē kuài de duō.",
+      "vi": "Đi tàu cao tốc nhanh hơn nhiều so với đi tàu thường."
+    },
+    "usageNote": "Khi làm phó từ chỉ sự việc sắp xảy ra, thường đi với 了 ở cuối câu: 快下雨了 (Sắp mưa rồi), 快到家了 (Sắp về tới nhà rồi)."
+  },
+  {
+    "id": "hsk2-085",
+    "level": "2",
+    "syllabusNo": 85,
+    "officialHeadword": "快乐",
+    "simplified": "快乐",
+    "traditional": "快樂",
+    "pinyin": "kuài lè",
+    "numericPinyin": "kuai4 le4",
+    "hanViet": "Khoái lạc",
+    "pos": "Tính từ",
+    "meaningVi": "vui vẻ, hạnh phúc",
+    "radical": "忄",
+    "unitId": 2,
+    "example": {
+      "zh": "祝你生日快乐！",
+      "pinyin": "Zhù nǐ shēngrì kuàilè!",
+      "vi": "Chúc bạn sinh nhật vui vẻ!"
+    },
+    "usageNote": "Rất hay dùng trong lời chúc ngày lễ, sinh nhật: 生日快乐 (Chúc mừng sinh nhật), 新年快乐 (Chúc mừng năm mới)."
+  },
+  {
+    "id": "hsk2-086",
+    "level": "2",
+    "syllabusNo": 86,
+    "officialHeadword": "快要",
+    "simplified": "快要",
+    "traditional": "快要",
+    "pinyin": "kuài yào",
+    "numericPinyin": "kuai4 yao4",
+    "hanViet": "Khoái yếu",
+    "pos": "Phó từ",
+    "meaningVi": "sắp, sắp sửa",
+    "radical": "忄",
+    "unitId": 8,
+    "example": {
+      "zh": "火车快要开了，我们快上车吧！",
+      "pinyin": "Huǒchē kuàiyào kāi le, wǒmen kuài shàngchē ba!",
+      "vi": "Tàu sắp chạy rồi, chúng ta mau lên tàu đi!"
+    },
+    "usageNote": "Cấu trúc: 快要 + Động từ/Tính từ + 了. Lưu ý: nếu trong câu có mốc thời gian cụ thể (như 明天, 下个月) thì dùng 就要……了 thay cho 快要……了."
+  },
+  {
+    "id": "hsk2-087",
+    "level": "2",
+    "syllabusNo": 87,
+    "officialHeadword": "篮球",
+    "simplified": "篮球",
+    "traditional": "籃球",
+    "pinyin": "lán qiú",
+    "numericPinyin": "lan2 qiu2",
+    "hanViet": "Lam cầu",
+    "pos": "Danh từ",
+    "meaningVi": "bóng rổ",
+    "radical": "竹",
+    "classifiers": [
+      "个",
+      "只"
+    ],
+    "unitId": 5,
+    "example": {
+      "zh": "弟弟每天放学后都和同学打篮球。",
+      "pinyin": "Dìdi měitiān fàngxué hòu dōu hé tóngxué dǎ lánqiú.",
+      "vi": "Mỗi ngày sau khi tan học em trai đều chơi bóng rổ với bạn cùng lớp."
+    }
+  },
+  {
+    "id": "hsk2-088",
+    "level": "2",
+    "syllabusNo": 88,
+    "officialHeadword": "累",
+    "simplified": "累",
+    "traditional": "累",
+    "pinyin": "lèi",
+    "numericPinyin": "lei4",
+    "hanViet": "Lụy",
+    "pos": "Tính từ · Động từ",
+    "meaningVi": "mệt, mệt mỏi",
+    "radical": "糸",
+    "unitId": 2,
+    "example": {
+      "zh": "今天工作了一整天，我真累啊。",
+      "pinyin": "Jīntiān gōngzuò le yì zhěng tiān, wǒ zhēn lèi a.",
+      "vi": "Hôm nay làm việc cả ngày trời, tôi mệt thật đấy."
+    }
+  },
+  {
+    "id": "hsk2-089",
+    "level": "2",
+    "syllabusNo": 89,
+    "officialHeadword": "离",
+    "simplified": "离",
+    "traditional": "離",
+    "pinyin": "lí",
+    "numericPinyin": "li2",
+    "hanViet": "Ly",
+    "pos": "Động từ",
+    "meaningVi": "cách (khoảng cách địa lý hoặc thời gian); rời khỏi",
+    "radical": "禸",
+    "unitId": 1,
+    "example": {
+      "zh": "我家离公司不远，坐地铁二十分钟。",
+      "pinyin": "Wǒ jiā lí gōngsī bù yuǎn, zuò dìtiě èrshí fēnzhōng.",
+      "vi": "Nhà tôi cách công ty không xa, đi tàu điện ngầm mất hai mươi phút."
+    },
+    "usageNote": "Cấu trúc hỏi/nói khoảng cách: A + 离 + B + 很近 / 很远 / [khoảng cách]. Ví dụ: 学校离这儿远吗？ (Trường cách đây có xa không?)."
+  },
+  {
+    "id": "hsk2-090",
+    "level": "2",
+    "syllabusNo": 90,
+    "officialHeadword": "里面",
+    "simplified": "里面",
+    "traditional": "裡面",
+    "pinyin": "lǐ miàn",
+    "numericPinyin": "li3 mian4",
+    "hanViet": "Lý diện",
+    "pos": "Danh từ",
+    "meaningVi": "bên trong, phía trong",
+    "radical": "里",
+    "unitId": 7,
+    "example": {
+      "zh": "书包里面有两本书和一支笔。",
+      "pinyin": "Shūbāo lǐmiàn yǒu liǎng běn shū hé yì zhī bǐ.",
+      "vi": "Bên trong cặp sách có hai quyển sách và một cây bút."
+    }
+  },
+  {
+    "id": "hsk2-091",
+    "level": "2",
+    "syllabusNo": 91,
+    "officialHeadword": "楼",
+    "simplified": "楼",
+    "traditional": "樓",
+    "pinyin": "lóu",
+    "numericPinyin": "lou2",
+    "hanViet": "Lâu",
+    "pos": "Danh từ",
+    "meaningVi": "tầng (nhà); tòa nhà nhiều tầng",
+    "radical": "木",
+    "unitId": 7,
+    "example": {
+      "zh": "我们的教室在三楼。",
+      "pinyin": "Wǒmen de jiàoshì zài sān lóu.",
+      "vi": "Phòng học của chúng tôi ở tầng ba."
+    },
+    "usageNote": "Lưu ý: ở Trung Quốc đại lục, tầng trệt gọi là 一楼 (tầng 1), lên một tầng là 二楼 (tầng 2), giống cách đếm miền Bắc Việt Nam."
+  },
+  {
+    "id": "hsk2-092",
+    "level": "2",
+    "syllabusNo": 92,
+    "officialHeadword": "路",
+    "simplified": "路",
+    "traditional": "路",
+    "pinyin": "lù",
+    "numericPinyin": "lu4",
+    "hanViet": "Lộ",
+    "pos": "Danh từ",
+    "meaningVi": "đường, con đường; tuyến (xe buýt)",
+    "radical": "足",
+    "unitId": 1,
+    "example": {
+      "zh": "这条路前面就是地铁站。",
+      "pinyin": "Zhè tiáo lù qiánmian jiù shì dìtiězhàn.",
+      "vi": "Phía trước con đường này chính là ga tàu điện ngầm."
+    }
+  },
+  {
+    "id": "hsk2-093",
+    "level": "2",
+    "syllabusNo": 93,
+    "officialHeadword": "路上",
+    "simplified": "路上",
+    "traditional": "路上",
+    "pinyin": "lù shang",
+    "numericPinyin": "lu4 shang5",
+    "hanViet": "Lộ thượng",
+    "pos": "Danh từ",
+    "meaningVi": "trên đường, dọc đường",
+    "radical": "足",
+    "unitId": 1,
+    "example": {
+      "zh": "路上车很多，你开车要慢一点儿。",
+      "pinyin": "Lùshang chē hěn duō, nǐ kāichē yào màn yìdiǎnr.",
+      "vi": "Trên đường xe rất đông, bạn lái xe chậm một chút nhé."
+    }
+  },
+  {
+    "id": "hsk2-094",
+    "level": "2",
+    "syllabusNo": 94,
+    "officialHeadword": "旅游",
+    "simplified": "旅游",
+    "traditional": "旅遊",
+    "pinyin": "lǚ yóu",
+    "numericPinyin": "lv3 you2",
+    "hanViet": "Lữ du",
+    "pos": "Động từ",
+    "meaningVi": "du lịch, đi du lịch",
+    "radical": "方",
+    "unitId": 1,
+    "example": {
+      "zh": "今年夏天我们想去云南旅游。",
+      "pinyin": "Jīnnián xiàtiān wǒmen xiǎng qù Yúnnán lǚyóu.",
+      "vi": "Mùa hè năm nay chúng tôi muốn đi Vân Nam du lịch."
+    }
+  },
+  {
+    "id": "hsk2-095",
+    "level": "2",
+    "syllabusNo": 95,
+    "officialHeadword": "绿茶",
+    "simplified": "绿茶",
+    "traditional": "綠茶",
+    "pinyin": "lǜ chá",
+    "numericPinyin": "lv4 cha2",
+    "hanViet": "Lục trà",
+    "pos": "Danh từ",
+    "meaningVi": "trà xanh",
+    "radical": "纟",
+    "unitId": 3,
+    "example": {
+      "zh": "爷爷最喜欢喝中国绿茶。",
+      "pinyin": "Yéye zuì xǐhuan hē Zhōngguó lǜchá.",
+      "vi": "Ông nội thích uống trà xanh Trung Quốc nhất."
+    }
+  },
+  {
+    "id": "hsk2-096",
+    "level": "2",
+    "syllabusNo": 96,
+    "officialHeadword": "绿色",
+    "simplified": "绿色",
+    "traditional": "綠色",
+    "pinyin": "lǜ sè",
+    "numericPinyin": "lv4 se4",
+    "hanViet": "Lục sắc",
+    "pos": "Danh từ · Tính từ",
+    "meaningVi": "màu xanh lá cây",
+    "radical": "纟",
+    "unitId": 4,
+    "example": {
+      "zh": "春天到了，公园里的树都是绿色的。",
+      "pinyin": "Chūntiān dào le, gōngyuán lǐ de shù dōu shì lǜsè de.",
+      "vi": "Mùa xuân đến rồi, cây cối trong công viên đều mang màu xanh lá."
+    }
+  },
+  {
+    "id": "hsk2-097",
+    "level": "2",
+    "syllabusNo": 97,
+    "officialHeadword": "慢",
+    "simplified": "慢",
+    "traditional": "慢",
+    "pinyin": "màn",
+    "numericPinyin": "man4",
+    "hanViet": "Mạn",
+    "pos": "Tính từ",
+    "meaningVi": "chậm, chậm rãi",
+    "radical": "忄",
+    "unitId": 4,
+    "example": {
+      "zh": "请你走慢一点儿，等等我！",
+      "pinyin": "Qǐng nǐ zǒu màn yìdiǎnr, děngdeng wǒ!",
+      "vi": "Bạn đi chậm lại một chút, đợi tôi với!"
+    }
+  },
+  {
+    "id": "hsk2-098",
+    "level": "2",
+    "syllabusNo": 98,
+    "officialHeadword": "没意思",
+    "simplified": "没意思",
+    "traditional": "沒意思",
+    "pinyin": "méi yì si",
+    "numericPinyin": "mei2 yi4 si5",
+    "hanViet": "Một ý tứ",
+    "pos": "Cụm từ",
+    "meaningVi": "nhàm chán, vô vị, không thú vị",
+    "radical": "氵",
+    "unitId": 5,
+    "example": {
+      "zh": "我觉得这个游戏很没意思，不想玩了。",
+      "pinyin": "Wǒ juéde zhège yóuxì hěn méi yìsi, bù xiǎng wán le.",
+      "vi": "Tôi thấy trò chơi này chán lắm, không muốn chơi nữa."
+    }
+  },
+  {
+    "id": "hsk2-099",
+    "level": "2",
+    "syllabusNo": 99,
+    "officialHeadword": "每",
+    "simplified": "每",
+    "traditional": "每",
+    "pinyin": "měi",
+    "numericPinyin": "mei3",
+    "hanViet": "Mỗi",
+    "pos": "Đại từ · Phó từ",
+    "meaningVi": "mỗi, mọi",
+    "radical": "母",
+    "unitId": 6,
+    "example": {
+      "zh": "我每天都练习半个小时汉语。",
+      "pinyin": "Wǒ měitiān dōu liànxí bàn ge xiǎoshí Hànyǔ.",
+      "vi": "Ngày nào tôi cũng luyện tiếng Trung nửa tiếng."
+    },
+    "usageNote": "每 thường đi cặp với 都 ở phía sau: 每 + [lượng từ/danh từ] + ... + 都 + [động từ] (每个人都有 = Mỗi người đều có). Lưu ý 每天 và 每年 không cần lượng từ 个."
+  },
+  {
+    "id": "hsk2-100",
+    "level": "2",
+    "syllabusNo": 100,
+    "officialHeadword": "门",
+    "simplified": "门",
+    "traditional": "門",
+    "pinyin": "mén",
+    "numericPinyin": "men2",
+    "hanViet": "Môn",
+    "pos": "Danh từ",
+    "meaningVi": "cửa, cổng",
+    "radical": "门",
+    "unitId": 7,
+    "example": {
+      "zh": "房间里有点儿冷，请把门关上吧。",
+      "pinyin": "Fángjiān lǐ yǒudiǎnr lěng, qǐng bǎ mén guānshang ba.",
+      "vi": "Trong phòng hơi lạnh, xin đóng cửa lại nhé."
+    }
+  },
+  {
+    "id": "hsk2-101",
+    "level": "2",
+    "syllabusNo": 101,
+    "officialHeadword": "门口",
+    "simplified": "门口",
+    "traditional": "門口",
+    "pinyin": "mén kǒu",
+    "numericPinyin": "men2 kou3",
+    "hanViet": "Môn khẩu",
+    "pos": "Danh từ",
+    "meaningVi": "cổng, cửa ra vào",
+    "radical": "门",
+    "classifiers": [
+      "个"
+    ],
+    "unitId": 7,
+    "example": {
+      "zh": "我在学校门口等你。",
+      "pinyin": "Wǒ zài xuéxiào ménkǒu děng nǐ.",
+      "vi": "Tôi đợi bạn ở cổng trường nhé."
+    }
+  },
+  {
+    "id": "hsk2-102",
+    "level": "2",
+    "syllabusNo": 102,
+    "officialHeadword": "门票",
+    "simplified": "门票",
+    "traditional": "門票",
+    "pinyin": "mén piào",
+    "numericPinyin": "men2 piao4",
+    "hanViet": "Môn phiếu",
+    "pos": "Danh từ",
+    "meaningVi": "vé vào cửa (công viên, bảo tàng, khu du lịch)",
+    "radical": "门",
+    "unitId": 1,
+    "example": {
+      "zh": "请问，这个公园的门票多少钱一张？",
+      "pinyin": "Qǐngwèn, zhège gōngyuán de ménpiào duōshao qián yì zhāng?",
+      "vi": "Xin hỏi, vé vào cửa công viên này bao nhiêu tiền một tấm?"
+    }
+  },
+  {
+    "id": "hsk2-103",
+    "level": "2",
+    "syllabusNo": 103,
+    "officialHeadword": "面1",
+    "simplified": "面",
+    "traditional": "面",
+    "pinyin": "miàn",
+    "numericPinyin": "mian4",
+    "hanViet": "Diện",
+    "pos": "Hậu tố · Động từ · Danh từ · Lượng từ",
+    "meaningVi": "mặt, phía, bên (ghép thành phương vị từ); bề mặt",
+    "radical": "面",
+    "unitId": 7,
+    "example": {
+      "zh": "教学楼前面有一个大操场。",
+      "pinyin": "Jiàoxuélóu qiánmiàn yǒu yí ge dà cāochǎng.",
+      "vi": "Phía trước tòa nhà học có một sân vận động lớn."
+    },
+    "usageNote": "Thường kết hợp với 前, 后, 上, 下, 里, 外 để tạo thành phương vị từ hai âm tiết: 前面, 后面, 上面, 下面, 里面, 外面."
+  },
+  {
+    "id": "hsk2-104",
+    "level": "2",
+    "syllabusNo": 104,
+    "officialHeadword": "名",
+    "simplified": "名",
+    "traditional": "名",
+    "pinyin": "míng",
+    "numericPinyin": "ming2",
+    "hanViet": "Danh",
+    "pos": "Danh từ · Lượng từ",
+    "meaningVi": "tên; vị, người (lượng từ trang trọng cho học sinh, giáo viên, bác sĩ); thứ hạng",
+    "radical": "口",
+    "unitId": 6,
+    "example": {
+      "zh": "我们学校有两千多名学生。",
+      "pinyin": "Wǒmen xuéxiào yǒu liǎng qiān duō míng xuésheng.",
+      "vi": "Trường chúng tôi có hơn hai nghìn học sinh."
+    }
+  },
+  {
+    "id": "hsk2-105",
+    "level": "2",
+    "syllabusNo": 105,
+    "officialHeadword": "拿",
+    "simplified": "拿",
+    "traditional": "拿",
+    "pinyin": "ná",
+    "numericPinyin": "na2",
+    "hanViet": "Nã",
+    "pos": "Động từ",
+    "meaningVi": "cầm, lấy, mang theo",
+    "radical": "手",
+    "unitId": 4,
+    "example": {
+      "zh": "请帮我拿一下桌子上的那本书。",
+      "pinyin": "Qǐng bāng wǒ ná yíxià zhuōzi shàng de nà běn shū.",
+      "vi": "Xin giúp tôi lấy quyển sách kia trên bàn một lát."
+    }
+  },
+  {
+    "id": "hsk2-106",
+    "level": "2",
+    "syllabusNo": 106,
+    "officialHeadword": "那么",
+    "simplified": "那么",
+    "traditional": "那麼",
+    "pinyin": "nà me",
+    "numericPinyin": "na4 me5",
+    "hanViet": "Na ma",
+    "pos": "Đại từ · Liên từ",
+    "meaningVi": "như thế, đến vậy (trước tính từ); vậy thì (đầu câu)",
+    "radical": "阝",
+    "unitId": 4,
+    "example": {
+      "zh": "没想到这家饭馆的菜那么好吃！",
+      "pinyin": "Méi xiǎngdào zhè jiā fànguǎn de cài nàme hǎochī!",
+      "vi": "Không ngờ món ăn ở quán này lại ngon đến thế!"
+    },
+    "usageNote": "Đặt trước tính từ biểu thị mức độ cao (那么贵 = đắt thế cơ à, 那么远 = xa vậy sao); đặt đầu câu có nghĩa \"vậy thì\" (那么，我们明天见吧)."
+  },
+  {
+    "id": "hsk2-107",
+    "level": "2",
+    "syllabusNo": 107,
+    "officialHeadword": "那样",
+    "simplified": "那样",
+    "traditional": "那樣",
+    "pinyin": "nà yàng",
+    "numericPinyin": "na4 yang4",
+    "hanViet": "Na dạng",
+    "pos": "Đại từ",
+    "meaningVi": "như thế, kiểu đó, loại đó",
+    "radical": "阝",
+    "unitId": 8,
+    "example": {
+      "zh": "我想买一件像你那样白色的衣服。",
+      "pinyin": "Wǒ xiǎng mǎi yí jiàn xiàng nǐ nàyàng báisè de yīfu.",
+      "vi": "Tôi muốn mua một chiếc áo màu trắng kiểu như của bạn."
+    }
+  },
+  {
+    "id": "hsk2-108",
+    "level": "2",
+    "syllabusNo": 108,
+    "officialHeadword": "奶茶",
+    "simplified": "奶茶",
+    "traditional": "奶茶",
+    "pinyin": "nǎi chá",
+    "numericPinyin": "nai3 cha2",
+    "hanViet": "Nãi trà",
+    "pos": "Danh từ",
+    "meaningVi": "trà sữa",
+    "radical": "女",
+    "unitId": 3,
+    "example": {
+      "zh": "妹妹最喜欢喝不太甜的奶茶。",
+      "pinyin": "Mèimei zuì xǐhuan hē bú tài tián de nǎichá.",
+      "vi": "Em gái thích uống trà sữa không quá ngọt nhất."
+    }
+  },
+  {
+    "id": "hsk2-109",
+    "level": "2",
+    "syllabusNo": 109,
+    "officialHeadword": "奶奶",
+    "simplified": "奶奶",
+    "traditional": "奶奶",
+    "pinyin": "nǎi nai",
+    "numericPinyin": "nai3 nai5",
+    "hanViet": "Nãi nãi",
+    "pos": "Danh từ",
+    "meaningVi": "bà nội; bà (cách gọi thân mật cụ bà)",
+    "radical": "女",
+    "classifiers": [
+      "位"
+    ],
+    "unitId": 2,
+    "example": {
+      "zh": "我奶奶今年七十五岁了，身体很好。",
+      "pinyin": "Wǒ nǎinai jīnnián qīshíwǔ suì le, shēntǐ hěn hǎo.",
+      "vi": "Bà nội tôi năm nay bảy mươi lăm tuổi rồi, sức khỏe rất tốt."
+    }
+  },
+  {
+    "id": "hsk2-110",
+    "level": "2",
+    "syllabusNo": 110,
+    "officialHeadword": "男孩儿",
+    "simplified": "男孩儿",
+    "traditional": "男孩兒",
+    "pinyin": "nán háir",
+    "numericPinyin": "nan2 hair2",
+    "hanViet": "Nam hài nhi",
+    "pos": "Danh từ",
+    "meaningVi": "bé trai, cậu bé",
+    "radical": "田",
+    "unitId": 2,
+    "example": {
+      "zh": "那个正在踢足球的男孩儿是我弟弟。",
+      "pinyin": "Nàge zhèngzài tī zúqiú de nánháir shì wǒ dìdi.",
+      "vi": "Cậu bé đang đá bóng kia là em trai tôi."
+    }
+  },
+  {
+    "id": "hsk2-111",
+    "level": "2",
+    "syllabusNo": 111,
+    "officialHeadword": "鸟",
+    "simplified": "鸟",
+    "traditional": "鳥",
+    "pinyin": "niǎo",
+    "numericPinyin": "niao3",
+    "hanViet": "Điểu",
+    "pos": "Danh từ",
+    "meaningVi": "con chim",
+    "radical": "鸟",
+    "unitId": 5,
+    "example": {
+      "zh": "早上公园里有很多小鸟在唱歌。",
+      "pinyin": "Zǎoshang gōngyuán lǐ yǒu hěn duō xiǎoniǎo zài chànggē.",
+      "vi": "Buổi sáng trong công viên có rất nhiều chú chim nhỏ đang hót."
+    }
+  },
+  {
+    "id": "hsk2-112",
+    "level": "2",
+    "syllabusNo": 112,
+    "officialHeadword": "女孩儿",
+    "simplified": "女孩儿",
+    "traditional": "女孩兒",
+    "pinyin": "nǚ háir",
+    "numericPinyin": "nv3 hair2",
+    "hanViet": "Nữ hài nhi",
+    "pos": "Danh từ",
+    "meaningVi": "bé gái, cô bé",
+    "radical": "女",
+    "unitId": 2,
+    "example": {
+      "zh": "这个穿红色衣服的小女孩儿非常可爱。",
+      "pinyin": "Zhège chuān hóngsè yīfu de xiǎo nǚháir fēicháng kěài.",
+      "vi": "Cô bé mặc áo màu đỏ này vô cùng đáng yêu."
+    }
+  },
+  {
+    "id": "hsk2-113",
+    "level": "2",
+    "syllabusNo": 113,
+    "officialHeadword": "旁边",
+    "simplified": "旁边",
+    "traditional": "旁邊",
+    "pinyin": "páng biān",
+    "numericPinyin": "pang2 bian1",
+    "hanViet": "Bàng biên",
+    "pos": "Danh từ",
+    "meaningVi": "bên cạnh, kế bên",
+    "radical": "方",
+    "unitId": 7,
+    "example": {
+      "zh": "书店旁边有一家很好的咖啡馆。",
+      "pinyin": "Shūdiàn pángbiān yǒu yì jiā hěn hǎo de kāfēiguǎn.",
+      "vi": "Bên cạnh hiệu sách có một quán cà phê rất tuyệt."
+    }
+  },
+  {
+    "id": "hsk2-114",
+    "level": "2",
+    "syllabusNo": 114,
+    "officialHeadword": "跑",
+    "simplified": "跑",
+    "traditional": "跑",
+    "pinyin": "pǎo",
+    "numericPinyin": "pao3",
+    "hanViet": "Bào",
+    "pos": "Động từ",
+    "meaningVi": "chạy",
+    "radical": "足",
+    "unitId": 5,
+    "example": {
+      "zh": "他跑得非常快，拿了第一名。",
+      "pinyin": "Tā pǎo de fēicháng kuài, ná le dì-yī míng.",
+      "vi": "Cậu ấy chạy cực kỳ nhanh, giành được giải nhất."
+    }
+  },
+  {
+    "id": "hsk2-115",
+    "level": "2",
+    "syllabusNo": 115,
+    "officialHeadword": "跑步",
+    "simplified": "跑步",
+    "traditional": "跑步",
+    "pinyin": "pǎo bù",
+    "numericPinyin": "pao3 bu4",
+    "hanViet": "Bào bộ",
+    "pos": "Động từ",
+    "meaningVi": "chạy bộ",
+    "radical": "足",
+    "unitId": 5,
+    "example": {
+      "zh": "爸爸每天早上都在公园跑步半个小时。",
+      "pinyin": "Bàba měitiān zǎoshang dōu zài gōngyuán pǎobù bàn ge xiǎoshí.",
+      "vi": "Mỗi sáng bố đều chạy bộ ở công viên nửa tiếng."
+    }
+  },
+  {
+    "id": "hsk2-116",
+    "level": "2",
+    "syllabusNo": 116,
+    "officialHeadword": "票",
+    "simplified": "票",
+    "traditional": "票",
+    "pinyin": "piào",
+    "numericPinyin": "piao4",
+    "hanViet": "Phiếu",
+    "pos": "Danh từ",
+    "meaningVi": "vé, phiếu",
+    "radical": "示",
+    "classifiers": [
+      "张"
+    ],
+    "unitId": 1,
+    "example": {
+      "zh": "明天去看电影的票你买好了吗？",
+      "pinyin": "Míngtiān qù kàn diànyǐng de piào nǐ mǎihǎo le ma?",
+      "vi": "Vé đi xem phim ngày mai bạn đã mua xong chưa?"
+    },
+    "usageNote": "Lượng từ của 票 (và 机票, 门票, 火车票) là 张: 一张票, 两张机票."
+  },
+  {
+    "id": "hsk2-117",
+    "level": "2",
+    "syllabusNo": 117,
+    "officialHeadword": "妻子",
+    "simplified": "妻子",
+    "traditional": "妻子",
+    "pinyin": "qī zi",
+    "numericPinyin": "qi1 zi5",
+    "hanViet": "Thê tử",
+    "pos": "Danh từ",
+    "meaningVi": "vợ",
+    "radical": "女",
+    "unitId": 2,
+    "example": {
+      "zh": "王先生和他的妻子都是大学老师。",
+      "pinyin": "Wáng xiānsheng hé tā de qīzi dōu shì dàxué lǎoshī.",
+      "vi": "Ông Vương và vợ của ông ấy đều là giảng viên đại học."
+    },
+    "usageNote": "妻子 là cách gọi trang trọng và lịch sự dùng trong cả văn nói lẫn văn viết (khẩu ngữ thân mật còn gọi là 老婆)."
+  },
+  {
+    "id": "hsk2-118",
+    "level": "2",
+    "syllabusNo": 118,
+    "officialHeadword": "起来",
+    "simplified": "起来",
+    "traditional": "起來",
+    "pinyin": "qǐ lái",
+    "numericPinyin": "qi3 lai2",
+    "hanViet": "Khởi lai",
+    "pos": "Động từ",
+    "meaningVi": "đứng dậy, ngồi dậy; bắt đầu (bổ ngữ xu hướng)",
+    "radical": "走",
+    "unitId": 2,
+    "example": {
+      "zh": "早上七点了，快起来吃早饭吧！",
+      "pinyin": "Zǎoshang qī diǎn le, kuài qǐlái chī zǎofàn ba!",
+      "vi": "Bảy giờ sáng rồi, mau dậy ăn sáng thôi!"
+    },
+    "usageNote": "Khi đứng sau động từ làm bổ ngữ (笑起来 = bật cười, 下起雨来 = bắt đầu đổ mưa), 起来 biểu thị hành động bắt đầu và tiếp diễn."
+  },
+  {
+    "id": "hsk2-119",
+    "level": "2",
+    "syllabusNo": 119,
+    "officialHeadword": "前面",
+    "simplified": "前面",
+    "traditional": "前面",
+    "pinyin": "qián miàn",
+    "numericPinyin": "qian2 mian4",
+    "hanViet": "Tiền diện",
+    "pos": "Danh từ",
+    "meaningVi": "phía trước, đằng trước",
+    "radical": "刂",
+    "unitId": 7,
+    "example": {
+      "zh": "超市就在银行前面，走路两分钟就到。",
+      "pinyin": "Chāoshì jiù zài yínháng qiánmiàn, zǒulù liǎng fēnzhōng jiù dào.",
+      "vi": "Siêu thị ở ngay phía trước ngân hàng, đi bộ hai phút là tới."
+    }
+  },
+  {
+    "id": "hsk2-120",
+    "level": "2",
+    "syllabusNo": 120,
+    "officialHeadword": "晴",
+    "simplified": "晴",
+    "traditional": "晴",
+    "pinyin": "qíng",
+    "numericPinyin": "qing2",
+    "hanViet": "Tình",
+    "pos": "Tính từ",
+    "meaningVi": "nắng, trời quang mây tạnh",
+    "radical": "日",
+    "unitId": 1,
+    "example": {
+      "zh": "明天是个大晴天，我们去爬山吧。",
+      "pinyin": "Míngtiān shì ge dà qíngtiān, wǒmen qù páshān ba.",
+      "vi": "Ngày mai là ngày trời nắng đẹp, chúng ta đi leo núi nhé."
+    }
+  },
+  {
+    "id": "hsk2-121",
+    "level": "2",
+    "syllabusNo": 121,
+    "officialHeadword": "球",
+    "simplified": "球",
+    "traditional": "球",
+    "pinyin": "qiú",
+    "numericPinyin": "qiu2",
+    "hanViet": "Cầu",
+    "pos": "Danh từ",
+    "meaningVi": "quả bóng; môn bóng",
+    "radical": "王",
+    "classifiers": [
+      "个",
+      "场"
+    ],
+    "unitId": 5,
+    "example": {
+      "zh": "小朋友们在草地上开心地玩球。",
+      "pinyin": "Xiǎopéngyǒumen zài cǎodì shàng kāixīn de wán qiú.",
+      "vi": "Các bạn nhỏ đang vui vẻ chơi bóng trên bãi cỏ."
+    }
+  },
+  {
+    "id": "hsk2-122",
+    "level": "2",
+    "syllabusNo": 122,
+    "officialHeadword": "让",
+    "simplified": "让",
+    "traditional": "讓",
+    "pinyin": "ràng",
+    "numericPinyin": "rang4",
+    "hanViet": "Nhượng",
+    "pos": "Động từ · Giới từ",
+    "meaningVi": "bảo, khiến, cho phép, để (ai làm gì); nhường",
+    "radical": "讠",
+    "unitId": 7,
+    "example": {
+      "zh": "医生让我多喝热水，好好休息。",
+      "pinyin": "Yīshēng ràng wǒ duō hē rèshuǐ, hǎohǎo xiūxi.",
+      "vi": "Bác sĩ dặn tôi uống nhiều nước ấm và nghỉ ngơi cho tốt."
+    },
+    "usageNote": "Mẫu câu kiêm ngữ cực thông dụng: A + 让 + B + Động từ/Tính từ (妈妈让我回家吃饭 = Mẹ bảo tôi về nhà ăn cơm; 这件事让我很高兴 = Chuyện này làm tôi rất vui)."
+  },
+  {
+    "id": "hsk2-123",
+    "level": "2",
+    "syllabusNo": 123,
+    "officialHeadword": "肉",
+    "simplified": "肉",
+    "traditional": "肉",
+    "pinyin": "ròu",
+    "numericPinyin": "rou4",
+    "hanViet": "Nhục",
+    "pos": "Danh từ",
+    "meaningVi": "thịt",
+    "radical": "肉",
+    "unitId": 3,
+    "example": {
+      "zh": "妈妈买的鱼和肉都非常新鲜。",
+      "pinyin": "Māma mǎi de yú hé ròu dōu fēicháng xīnxiān.",
+      "vi": "Cá và thịt mẹ mua đều vô cùng tươi ngon."
+    }
+  },
+  {
+    "id": "hsk2-124",
+    "level": "2",
+    "syllabusNo": 124,
+    "officialHeadword": "商场",
+    "simplified": "商场",
+    "traditional": "商場",
+    "pinyin": "shāng chǎng",
+    "numericPinyin": "shang1 chang3",
+    "hanViet": "Thương trường",
+    "pos": "Danh từ",
+    "meaningVi": "trung tâm thương mại, siêu thị bách hóa lớn",
+    "radical": "口",
+    "classifiers": [
+      "家"
+    ],
+    "unitId": 4,
+    "example": {
+      "zh": "周末姐姐和朋友一起去商场买衣服。",
+      "pinyin": "Zhōumò jiějie hé péngyou yìqǐ qù shāngchǎng mǎi yīfu.",
+      "vi": "Cuối tuần chị gái và bạn cùng nhau đi trung tâm thương mại mua quần áo."
+    }
+  },
+  {
+    "id": "hsk2-125",
+    "level": "2",
+    "syllabusNo": 125,
+    "officialHeadword": "上来",
+    "simplified": "上来",
+    "traditional": "上來",
+    "pinyin": "shàng lái",
+    "numericPinyin": "shang4 lai2",
+    "hanViet": "Thượng lai",
+    "pos": "Động từ",
+    "meaningVi": "đi lên đây (hướng lên về phía người nói ở trên)",
+    "radical": "一",
+    "unitId": 3,
+    "example": {
+      "zh": "我在三楼等你，你快上来吧。",
+      "pinyin": "Wǒ zài sān lóu děng nǐ, nǐ kuài shànglái ba.",
+      "vi": "Tôi đang đợi bạn ở tầng ba, bạn mau đi lên đây đi."
+    }
+  },
+  {
+    "id": "hsk2-126",
+    "level": "2",
+    "syllabusNo": 126,
+    "officialHeadword": "上面",
+    "simplified": "上面",
+    "traditional": "上面",
+    "pinyin": "shàng miàn",
+    "numericPinyin": "shang4 mian4",
+    "hanViet": "Thượng diện",
+    "pos": "Danh từ",
+    "meaningVi": "bên trên, phía trên",
+    "radical": "一",
+    "unitId": 7,
+    "example": {
+      "zh": "桌子上面放着一杯热咖啡。",
+      "pinyin": "Zhuōzi shàngmiàn fàngzhe yì bēi rè kāfēi.",
+      "vi": "Trên mặt bàn đang đặt một cốc cà phê nóng."
+    }
+  },
+  {
+    "id": "hsk2-127",
+    "level": "2",
+    "syllabusNo": 127,
+    "officialHeadword": "上去",
+    "simplified": "上去",
+    "traditional": "上去",
+    "pinyin": "shàng qù",
+    "numericPinyin": "shang4 qu4",
+    "hanViet": "Thượng khứ",
+    "pos": "Động từ",
+    "meaningVi": "đi lên trên (hướng lên rời xa người nói ở dưới)",
+    "radical": "一",
+    "unitId": 3,
+    "example": {
+      "zh": "老师在五楼办公室，我们一起上去吧。",
+      "pinyin": "Lǎoshī zài wǔ lóu bàngōngshì, wǒmen yìqǐ shàngqù ba.",
+      "vi": "Thầy cô ở văn phòng tầng năm, chúng ta cùng đi lên nhé."
+    }
+  },
+  {
+    "id": "hsk2-128",
+    "level": "2",
+    "syllabusNo": 128,
+    "officialHeadword": "上网",
+    "simplified": "上网",
+    "traditional": "上網",
+    "pinyin": "shàng wǎng",
+    "numericPinyin": "shang4 wang3",
+    "hanViet": "Thượng võng",
+    "pos": "Động từ",
+    "meaningVi": "lên mạng, truy cập Internet",
+    "radical": "一",
+    "unitId": 5,
+    "example": {
+      "zh": "我经常上网查资料和学习汉语。",
+      "pinyin": "Wǒ jīngcháng shàngwǎng chá zīliào hé xuéxí Hànyǔ.",
+      "vi": "Tôi thường xuyên lên mạng tra tài liệu và học tiếng Trung."
+    }
+  },
+  {
+    "id": "hsk2-129",
+    "level": "2",
+    "syllabusNo": 129,
+    "officialHeadword": "身体",
+    "simplified": "身体",
+    "traditional": "身體",
+    "pinyin": "shēn tǐ",
+    "numericPinyin": "shen1 ti3",
+    "hanViet": "Thân thể",
+    "pos": "Danh từ",
+    "meaningVi": "cơ thể, sức khỏe",
+    "radical": "身",
+    "classifiers": [
+      "具",
+      "个"
+    ],
+    "unitId": 2,
+    "example": {
+      "zh": "多运动对身体非常有好处。",
+      "pinyin": "Duō yùndòng duì shēntǐ fēicháng yǒu hǎochù.",
+      "vi": "Tập thể dục nhiều rất có ích cho sức khỏe."
+    },
+    "usageNote": "Khi hỏi thăm sức khỏe người lớn tuổi, người Trung Quốc hay nói 您身体好吗？ hoặc 祝您身体健康！."
+  },
+  {
+    "id": "hsk2-130",
+    "level": "2",
+    "syllabusNo": 130,
+    "officialHeadword": "生日",
+    "simplified": "生日",
+    "traditional": "生日",
+    "pinyin": "shēng rì",
+    "numericPinyin": "sheng1 ri4",
+    "hanViet": "Sinh nhật",
+    "pos": "Danh từ",
+    "meaningVi": "sinh nhật, ngày sinh",
+    "radical": "生",
+    "classifiers": [
+      "个"
+    ],
+    "unitId": 2,
+    "example": {
+      "zh": "下星期六是我的生日，我想请你吃饭。",
+      "pinyin": "Xià xīngqīliù shì wǒ de shēngrì, wǒ xiǎng qǐng nǐ chīfàn.",
+      "vi": "Thứ Bảy tuần sau là sinh nhật tôi, tôi muốn mời bạn ăn cơm."
+    }
+  },
+  {
+    "id": "hsk2-131",
+    "level": "2",
+    "syllabusNo": 131,
+    "officialHeadword": "时",
+    "simplified": "时",
+    "traditional": "旹",
+    "pinyin": "shí",
+    "numericPinyin": "shi2",
+    "hanViet": "Thời",
+    "pos": "Danh từ · Lượng từ",
+    "meaningVi": "lúc, khi; giờ, thời gian",
+    "radical": "日",
+    "unitId": 6,
+    "example": {
+      "zh": "我每天晚上十点准时睡觉。",
+      "pinyin": "Wǒ měitiān wǎnshang shí diǎn zhǔnshí shuìjiào.",
+      "vi": "Mỗi tối tôi đi ngủ đúng mười giờ."
+    },
+    "usageNote": "Trong văn nói và viết, 时 đứng cuối cụm động từ tương đương 的时候 (ví dụ: 上课时 = 上课的时候 – lúc đang học)."
+  },
+  {
+    "id": "hsk2-132",
+    "level": "2",
+    "syllabusNo": 132,
+    "officialHeadword": "事情",
+    "simplified": "事情",
+    "traditional": "事情",
+    "pinyin": "shì qing",
+    "numericPinyin": "shi4 qing5",
+    "hanViet": "Sự tình",
+    "pos": "Danh từ",
+    "meaningVi": "sự việc, công việc, chuyện",
+    "radical": "亅",
+    "classifiers": [
+      "件",
+      "桩"
+    ],
+    "unitId": 6,
+    "example": {
+      "zh": "今天公司有很多事情要做，我得加班。",
+      "pinyin": "Jīntiān gōngsī yǒu hěn duō shìqing yào zuò, wǒ děi jiābān.",
+      "vi": "Hôm nay công ty có rất nhiều việc phải làm, tôi phải tăng ca."
+    }
+  },
+  {
+    "id": "hsk2-133",
+    "level": "2",
+    "syllabusNo": 133,
+    "officialHeadword": "手",
+    "simplified": "手",
+    "traditional": "手",
+    "pinyin": "shǒu",
+    "numericPinyin": "shou3",
+    "hanViet": "Thủ",
+    "pos": "Danh từ",
+    "meaningVi": "bàn tay, tay",
+    "radical": "手",
+    "classifiers": [
+      "双",
+      "只"
+    ],
+    "unitId": 2,
+    "example": {
+      "zh": "饭前便后一定要洗手。",
+      "pinyin": "Fànqián biànhòu yídìng yào xǐshǒu.",
+      "vi": "Trước khi ăn và sau khi đi vệ sinh nhất định phải rửa tay."
+    }
+  },
+  {
+    "id": "hsk2-134",
+    "level": "2",
+    "syllabusNo": 134,
+    "officialHeadword": "手表",
+    "simplified": "手表",
+    "traditional": "手錶",
+    "pinyin": "shǒu biǎo",
+    "numericPinyin": "shou3 biao3",
+    "hanViet": "Thủ biểu",
+    "pos": "Danh từ",
+    "meaningVi": "đồng hồ đeo tay",
+    "radical": "手",
+    "classifiers": [
+      "块",
+      "只",
+      "个"
+    ],
+    "unitId": 4,
+    "example": {
+      "zh": "这块手表是爸爸送给我的生日礼物。",
+      "pinyin": "Zhè kuài shǒubiǎo shì bàba sònggěi wǒ de shēngrì lǐwù.",
+      "vi": "Chiếc đồng hồ đeo tay này là quà sinh nhật bố tặng cho tôi."
+    },
+    "usageNote": "Lượng từ chuẩn của 手表 là 块 (一块手表), động từ đeo đồng hồ là 戴 (戴手表)."
+  },
+  {
+    "id": "hsk2-135",
+    "level": "2",
+    "syllabusNo": 135,
+    "officialHeadword": "书包",
+    "simplified": "书包",
+    "traditional": "書包",
+    "pinyin": "shū bāo",
+    "numericPinyin": "shu1 bao1",
+    "hanViet": "Thư bao",
+    "pos": "Danh từ",
+    "meaningVi": "cặp sách, ba lô đi học",
+    "radical": "乛",
+    "classifiers": [
+      "个",
+      "只"
+    ],
+    "unitId": 4,
+    "example": {
+      "zh": "弟弟的新书包是绿色的。",
+      "pinyin": "Dìdi de xīn shūbāo shì lǜsè de.",
+      "vi": "Chiếc cặp sách mới của em trai có màu xanh lá."
+    }
+  },
+  {
+    "id": "hsk2-136",
+    "level": "2",
+    "syllabusNo": 136,
+    "officialHeadword": "舒服",
+    "simplified": "舒服",
+    "traditional": "舒服",
+    "pinyin": "shū fu",
+    "numericPinyin": "shu1 fu5",
+    "hanViet": "Thư phục",
+    "pos": "Tính từ",
+    "meaningVi": "thoải mái, dễ chịu; khỏe (thân thể)",
+    "radical": "舌",
+    "unitId": 2,
+    "example": {
+      "zh": "吃过药以后，我感觉舒服多了。",
+      "pinyin": "Chīguo yào yǐhòu, wǒ gǎnjué shūfu duō le.",
+      "vi": "Sau khi uống thuốc, tôi cảm thấy dễ chịu hơn nhiều rồi."
+    },
+    "usageNote": "不舒服 (bù shūfu) là cách nói cực phổ biến khi bị ốm hoặc mệt trong người (\"không khỏe / khó chịu trong người\")."
+  },
+  {
+    "id": "hsk2-137",
+    "level": "2",
+    "syllabusNo": 137,
+    "officialHeadword": "送",
+    "simplified": "送",
+    "traditional": "送",
+    "pinyin": "sòng",
+    "numericPinyin": "song4",
+    "hanViet": "Tống",
+    "pos": "Động từ",
+    "meaningVi": "tặng (quà); đưa tiễn; giao (hàng, đồ)",
+    "radical": "辶",
+    "unitId": 4,
+    "example": {
+      "zh": "明天朋友回国，我去机场送他。",
+      "pinyin": "Míngtiān péngyou huíguó, wǒ qù jīchǎng sòng tā.",
+      "vi": "Ngày mai bạn về nước, tôi ra sân bay tiễn anh ấy."
+    },
+    "usageNote": "Ba nghĩa rất hay gặp: 送礼物 (tặng quà), 送朋友去机场 (tiễn bạn ra sân bay), 送外卖 (giao đồ ăn)."
+  },
+  {
+    "id": "hsk2-138",
+    "level": "2",
+    "syllabusNo": 138,
+    "officialHeadword": "虽然",
+    "simplified": "虽然",
+    "traditional": "雖然",
+    "pinyin": "suī rán",
+    "numericPinyin": "sui1 ran2",
+    "hanViet": "Tuy nhiên",
+    "pos": "Liên từ",
+    "meaningVi": "tuy, mặc dù",
+    "radical": "口",
+    "unitId": 8,
+    "example": {
+      "zh": "虽然汉字有点儿难，但是很有意思。",
+      "pinyin": "Suīrán Hànzì yǒudiǎnr nán, dànshì hěn yǒuyìsi.",
+      "vi": "Tuy chữ Hán hơi khó nhưng rất thú vị."
+    },
+    "usageNote": "Luôn đi cặp với 但是 hoặc 可是 trong vế sau: 虽然……，但是……. Lưu ý âm Hán-Việt là \"Tuy nhiên\" nhưng nghĩa tiếng Trung là \"Tuy / Mặc dù\", không phải \"Tuy nhiên\" của tiếng Việt!"
+  },
+  {
+    "id": "hsk2-139",
+    "level": "2",
+    "syllabusNo": 139,
+    "officialHeadword": "所以",
+    "simplified": "所以",
+    "traditional": "所以",
+    "pinyin": "suǒ yǐ",
+    "numericPinyin": "suo3 yi3",
+    "hanViet": "Sở dĩ",
+    "pos": "Liên từ",
+    "meaningVi": "cho nên, vì vậy, do đó",
+    "radical": "户",
+    "unitId": 8,
+    "example": {
+      "zh": "因为今天下雨，所以我坐出租车去上班。",
+      "pinyin": "Yīnwèi jīntiān xiàyǔ, suǒyǐ wǒ zuò chūzūchē qù shàngbān.",
+      "vi": "Bởi vì hôm nay trời mưa nên tôi đi taxi đến chỗ làm."
+    },
+    "usageNote": "Đi cặp với 因为 (因为……，所以……). Tránh nhầm với từ \"sở dĩ\" trong tiếng Việt (vì trong tiếng Trung 所以 đứng ở vế KẾT QUẢ = \"cho nên\")."
+  },
+  {
+    "id": "hsk2-140",
+    "level": "2",
+    "syllabusNo": 140,
+    "officialHeadword": "疼",
+    "simplified": "疼",
+    "traditional": "疼",
+    "pinyin": "téng",
+    "numericPinyin": "teng2",
+    "hanViet": "Đông",
+    "pos": "Tính từ · Động từ",
+    "meaningVi": "đau, nhức; thương yêu hết mực",
+    "radical": "疒",
+    "unitId": 2,
+    "example": {
+      "zh": "我今天有点儿头疼，想去医院看看。",
+      "pinyin": "Wǒ jīntiān yǒudiǎnr tóuténg, xiǎng qù yīyuàn kànkan.",
+      "vi": "Hôm nay tôi hơi đau đầu, muốn đi bệnh viện khám thử."
+    },
+    "usageNote": "Đặt sau bộ phận cơ thể để nói bị đau chỗ đó: 头疼 (đau đầu), 眼睛疼 (đau mắt), 肚子疼 (đau bụng)."
+  },
+  {
+    "id": "hsk2-141",
+    "level": "2",
+    "syllabusNo": 141,
+    "officialHeadword": "踢",
+    "simplified": "踢",
+    "traditional": "踢",
+    "pinyin": "tī",
+    "numericPinyin": "ti1",
+    "hanViet": "Thích",
+    "pos": "Động từ",
+    "meaningVi": "đá (bằng chân), chơi (bóng đá)",
+    "radical": "足",
+    "unitId": 5,
+    "example": {
+      "zh": "周末他经常和朋友一起踢足球。",
+      "pinyin": "Zhōumò tā jīngcháng hé péngyou yìqǐ tī zúqiú.",
+      "vi": "Cuối tuần cậu ấy thường xuyên đá bóng cùng bạn bè."
+    }
+  },
+  {
+    "id": "hsk2-142",
+    "level": "2",
+    "syllabusNo": 142,
+    "officialHeadword": "题",
+    "simplified": "题",
+    "traditional": "題",
+    "pinyin": "tí",
+    "numericPinyin": "ti2",
+    "hanViet": "Đề",
+    "pos": "Danh từ",
+    "meaningVi": "câu hỏi (bài tập, bài thi); đề tài, chủ đề",
+    "radical": "页",
+    "unitId": 6,
+    "example": {
+      "zh": "今天的汉语考试一共有三十道题。",
+      "pinyin": "Jīntiān de Hànyǔ kǎoshì yígòng yǒu sānshí dào tí.",
+      "vi": "Bài thi tiếng Trung hôm nay có tổng cộng ba mươi câu hỏi."
+    }
+  },
+  {
+    "id": "hsk2-143",
+    "level": "2",
+    "syllabusNo": 143,
+    "officialHeadword": "条",
+    "simplified": "条",
+    "traditional": "條",
+    "pinyin": "tiáo",
+    "numericPinyin": "tiao2",
+    "hanViet": "Điều",
+    "pos": "Lượng từ · Danh từ",
+    "meaningVi": "chiếc, cái, con (lượng từ cho vật dài, mềm như quần, cá, đường, sông)",
+    "radical": "木",
+    "unitId": 4,
+    "example": {
+      "zh": "这条黑色的裤子非常合身。",
+      "pinyin": "Zhè tiáo hēisè de kùzi fēicháng héshēn.",
+      "vi": "Chiếc quần màu đen này mặc rất vừa vặn."
+    },
+    "usageNote": "Lượng từ cực hữu ích dùng cho các vật dáng dài hoặc uốn lượn: 一条裤子 (chiếc quần), 一条鱼 (con cá), 一条路 (con đường), 一条河 (dòng sông)."
+  },
+  {
+    "id": "hsk2-144",
+    "level": "2",
+    "syllabusNo": 144,
+    "officialHeadword": "跳舞",
+    "simplified": "跳舞",
+    "traditional": "跳舞",
+    "pinyin": "tiào wǔ",
+    "numericPinyin": "tiao4 wu3",
+    "hanViet": "Khiêu vũ",
+    "pos": "Động từ",
+    "meaningVi": "nhảy múa, khiêu vũ",
+    "radical": "足",
+    "unitId": 5,
+    "example": {
+      "zh": "姐姐既会唱歌，又会跳舞。",
+      "pinyin": "Jiějie jì huì chànggē, yòu huì tiàowǔ.",
+      "vi": "Chị gái vừa biết hát vừa biết nhảy múa."
+    },
+    "usageNote": "Là động từ ly hợp (跳 + 舞): muốn thêm thời lượng hoặc bổ ngữ phải tách ra, ví dụ 跳了两个小时舞 (nhảy múa suốt hai tiếng)."
+  },
+  {
+    "id": "hsk2-145",
+    "level": "2",
+    "syllabusNo": 145,
+    "officialHeadword": "头",
+    "simplified": "头",
+    "traditional": "頭",
+    "pinyin": "tóu",
+    "numericPinyin": "tou2",
+    "hanViet": "Đầu",
+    "pos": "Danh từ · Lượng từ · Tính từ",
+    "meaningVi": "cái đầu; phần đầu, bắt đầu",
+    "radical": "大",
+    "classifiers": [
+      "个"
+    ],
+    "unitId": 2,
+    "example": {
+      "zh": "我睡了一觉，现在头不疼了。",
+      "pinyin": "Wǒ shuì le yí jiào, xiànzài tóu bù téng le.",
+      "vi": "Tôi ngủ một giấc xong, bây giờ đầu hết đau rồi."
+    }
+  },
+  {
+    "id": "hsk2-146",
+    "level": "2",
+    "syllabusNo": 146,
+    "officialHeadword": "外国",
+    "simplified": "外国",
+    "traditional": "外國",
+    "pinyin": "wài guó",
+    "numericPinyin": "wai4 guo2",
+    "hanViet": "Ngoại quốc",
+    "pos": "Danh từ",
+    "meaningVi": "nước ngoài",
+    "radical": "夕",
+    "classifiers": [
+      "个"
+    ],
+    "unitId": 1,
+    "example": {
+      "zh": "我们大学有很多外国留学生。",
+      "pinyin": "Wǒmen dàxué yǒu hěn duō wàiguó liúxuéshēng.",
+      "vi": "Trường đại học của chúng tôi có rất nhiều du học sinh nước ngoài."
+    }
+  },
+  {
+    "id": "hsk2-147",
+    "level": "2",
+    "syllabusNo": 147,
+    "officialHeadword": "外面",
+    "simplified": "外面",
+    "traditional": "外面",
+    "pinyin": "wài miàn",
+    "numericPinyin": "wai4 mian4",
+    "hanViet": "Ngoại diện",
+    "pos": "Danh từ",
+    "meaningVi": "bên ngoài, phía ngoài",
+    "radical": "夕",
+    "unitId": 7,
+    "example": {
+      "zh": "外面风很大，请把窗户关上吧。",
+      "pinyin": "Wàimiàn fēng hěn dà, qǐng bǎ chuānghu guānshang ba.",
+      "vi": "Bên ngoài gió rất to, xin hãy đóng cửa sổ lại nhé."
+    }
+  },
+  {
+    "id": "hsk2-148",
+    "level": "2",
+    "syllabusNo": 148,
+    "officialHeadword": "完",
+    "simplified": "完",
+    "traditional": "完",
+    "pinyin": "wán",
+    "numericPinyin": "wan2",
+    "hanViet": "Hoàn",
+    "pos": "Động từ",
+    "meaningVi": "xong, hết, hoàn thành",
+    "radical": "宀",
+    "unitId": 6,
+    "example": {
+      "zh": "我做完作业以后就去看电影。",
+      "pinyin": "Wǒ zuòwán zuòyè yǐhòu jiù qù kàn diànyǐng.",
+      "vi": "Sau khi làm xong bài tập tôi sẽ đi xem phim ngay."
+    },
+    "usageNote": "Rất hay đứng sau động từ làm bổ ngữ kết quả chỉ sự hoàn tất: 吃完 (ăn xong), 看完 (xem xong), 写完 (viết xong), 卖完 (bán hết)."
+  },
+  {
+    "id": "hsk2-149",
+    "level": "2",
+    "syllabusNo": 149,
+    "officialHeadword": "万",
+    "simplified": "万",
+    "traditional": "萬",
+    "pinyin": "wàn",
+    "numericPinyin": "wan4",
+    "hanViet": "Vạn",
+    "pos": "Số từ",
+    "meaningVi": "vạn, mười nghìn (10.000)",
+    "radical": "一",
+    "unitId": 4,
+    "example": {
+      "zh": "这辆新车花了二十万块钱。",
+      "pinyin": "Zhè liàng xīn chē huā le èrshí wàn kuài qián.",
+      "vi": "Chiếc ô tô mới này tốn hai trăm nghìn tệ (hai mươi vạn tệ)."
+    },
+    "usageNote": "Điểm dễ nhầm lớn với người Việt: tiếng Trung nhóm số theo từng 4 chữ số (vạn = 10.000), không nhóm theo 3 chữ số như tiếng Việt! 10.000 = 一万, 50.000 = 五万, 100.000 = 十万."
+  },
+  {
+    "id": "hsk2-150",
+    "level": "2",
+    "syllabusNo": 150,
+    "officialHeadword": "往",
+    "simplified": "往",
+    "traditional": "往",
+    "pinyin": "wǎng",
+    "numericPinyin": "wang3",
+    "hanViet": "Vãng",
+    "pos": "Động từ · Giới từ",
+    "meaningVi": "về phía, hướng tới (chỉ phương hướng di chuyển)",
+    "radical": "彳",
+    "unitId": 1,
+    "example": {
+      "zh": "请往前走五百米，然后往左拐。",
+      "pinyin": "Qǐng wǎng qián zǒu wǔbǎi mǐ, ránhòu wǎng zuǒ guǎi.",
+      "vi": "Xin đi thẳng về phía trước năm trăm mét, sau đó rẽ trái."
+    },
+    "usageNote": "Mẫu chỉ đường chuẩn HSK 2: 往 + [phương hướng: 前/后/左/右/东/西] + 走/拐 (rẽ)."
+  },
+  {
+    "id": "hsk2-151",
+    "level": "2",
+    "syllabusNo": 151,
+    "officialHeadword": "网上",
+    "simplified": "网上",
+    "traditional": "網上",
+    "pinyin": "wǎng shang",
+    "numericPinyin": "wang3 shang5",
+    "hanViet": "Võng thượng",
+    "pos": "Danh từ",
+    "meaningVi": "trên mạng, trực tuyến",
+    "radical": "冂",
+    "unitId": 5,
+    "example": {
+      "zh": "现在很多人喜欢在网上买东西。",
+      "pinyin": "Xiànzài hěn duō rén xǐhuan zài wǎngshang mǎi dōngxi.",
+      "vi": "Hiện nay rất nhiều người thích mua sắm trên mạng."
+    }
+  },
+  {
+    "id": "hsk2-152",
+    "level": "2",
+    "syllabusNo": 152,
+    "officialHeadword": "忘",
+    "simplified": "忘",
+    "traditional": "忘",
+    "pinyin": "wàng",
+    "numericPinyin": "wang4",
+    "hanViet": "Vong",
+    "pos": "Động từ",
+    "meaningVi": "quên, bỏ quên",
+    "radical": "心",
+    "unitId": 6,
+    "example": {
+      "zh": "糟糕，我今天忘带手机了！",
+      "pinyin": "Zāogāo, wǒ jīntiān wàng dài shǒujī le!",
+      "vi": "Chết rồi, hôm nay tôi quên mang điện thoại rồi!"
+    }
+  },
+  {
+    "id": "hsk2-153",
+    "level": "2",
+    "syllabusNo": 153,
+    "officialHeadword": "位",
+    "simplified": "位",
+    "traditional": "位",
+    "pinyin": "wèi",
+    "numericPinyin": "wei4",
+    "hanViet": "Vị",
+    "pos": "Lượng từ",
+    "meaningVi": "vị (lượng từ kính trọng dành cho người)",
+    "radical": "亻",
+    "unitId": 7,
+    "example": {
+      "zh": "这位是我们新来的汉语老师。",
+      "pinyin": "Zhè wèi shì wǒmen xīn lái de Hànyǔ lǎoshī.",
+      "vi": "Vị này là giáo viên tiếng Trung mới đến của chúng tôi."
+    },
+    "usageNote": "Lịch sự và trang trọng hơn 个 khi chỉ thầy cô, khách hàng, người lớn tuổi: 一位老师, 两位客人, 请问您几位？ (Xin hỏi quý khách đi mấy vị ạ?)."
+  },
+  {
+    "id": "hsk2-154",
+    "level": "2",
+    "syllabusNo": 154,
+    "officialHeadword": "为什么",
+    "simplified": "为什么",
+    "traditional": "為什麼",
+    "pinyin": "wèi shén me",
+    "numericPinyin": "wei4 shen2 me5",
+    "hanViet": "Vị thậm ma",
+    "pos": "Cụm từ",
+    "meaningVi": "tại sao, vì sao",
+    "radical": "丶",
+    "unitId": 8,
+    "example": {
+      "zh": "你今天为什么没有来上课？",
+      "pinyin": "Nǐ jīntiān wèishénme méiyǒu lái shàngkè?",
+      "vi": "Tại sao hôm nay bạn không đến lớp học?"
+    },
+    "usageNote": "Câu hỏi với 为什么 thường được trả lời bằng 因为…… (bởi vì...). Có thể đặt trước hoặc ngay sau chủ ngữ."
+  },
+  {
+    "id": "hsk2-155",
+    "level": "2",
+    "syllabusNo": 155,
+    "officialHeadword": "希望",
+    "simplified": "希望",
+    "traditional": "希望",
+    "pinyin": "xī wàng",
+    "numericPinyin": "xi1 wang4",
+    "hanViet": "Hy vọng",
+    "pos": "Động từ",
+    "meaningVi": "hy vọng, mong muốn; niềm hy vọng",
+    "radical": "巾",
+    "classifiers": [
+      "个"
+    ],
+    "unitId": 1,
+    "example": {
+      "zh": "我希望明年能去中国旅游。",
+      "pinyin": "Wǒ xīwàng míngnián néng qù Zhōngguó lǚyóu.",
+      "vi": "Tôi hy vọng năm sau có thể sang Trung Quốc du lịch."
+    }
+  },
+  {
+    "id": "hsk2-156",
+    "level": "2",
+    "syllabusNo": 156,
+    "officialHeadword": "洗",
+    "simplified": "洗",
+    "traditional": "洗",
+    "pinyin": "xǐ",
+    "numericPinyin": "xi3",
+    "hanViet": "Tẩy",
+    "pos": "Động từ",
+    "meaningVi": "rửa, giặt, gội, tắm",
+    "radical": "氵",
+    "unitId": 2,
+    "example": {
+      "zh": "吃水果前要先洗干净。",
+      "pinyin": "Chī shuǐguǒ qián yào xiān xǐ gānjìng.",
+      "vi": "Trước khi ăn trái cây phải rửa sạch trước đã."
+    },
+    "usageNote": "Tiếng Trung dùng chung động từ 洗 cho nhiều hành động làm sạch bằng nước: 洗手 (rửa tay), 洗衣服 (giặt quần áo), 洗澡 (tắm), 洗碗 (rửa bát)."
+  },
+  {
+    "id": "hsk2-157",
+    "level": "2",
+    "syllabusNo": 157,
+    "officialHeadword": "洗手间",
+    "simplified": "洗手间",
+    "traditional": "洗手間",
+    "pinyin": "xǐ shǒu jiān",
+    "numericPinyin": "xi3 shou3 jian1",
+    "hanViet": "Tẩy thủ gian",
+    "pos": "Danh từ",
+    "meaningVi": "nhà vệ sinh, phòng vệ sinh",
+    "radical": "氵",
+    "unitId": 2,
+    "example": {
+      "zh": "请问，这里的洗手间在几楼？",
+      "pinyin": "Qǐngwèn, zhèlǐ de xǐshǒujiān zài jǐ lóu?",
+      "vi": "Xin hỏi, nhà vệ sinh ở đây ở tầng mấy ạ?"
+    }
+  },
+  {
+    "id": "hsk2-158",
+    "level": "2",
+    "syllabusNo": 158,
+    "officialHeadword": "下来",
+    "simplified": "下来",
+    "traditional": "下來",
+    "pinyin": "xià lái",
+    "numericPinyin": "xia4 lai2",
+    "hanViet": "Hạ lai",
+    "pos": "Động từ",
+    "meaningVi": "đi xuống đây (hướng xuống về phía người nói ở dưới)",
+    "radical": "一",
+    "unitId": 3,
+    "example": {
+      "zh": "出租车已经在楼下等着了，你快下来吧。",
+      "pinyin": "Chūzūchē yǐjīng zài lóuxià děngzhe le, nǐ kuài xiàlái ba.",
+      "vi": "Xe taxi đang đợi dưới nhà rồi, bạn mau xuống đây đi."
+    }
+  },
+  {
+    "id": "hsk2-159",
+    "level": "2",
+    "syllabusNo": 159,
+    "officialHeadword": "下面",
+    "simplified": "下面",
+    "traditional": "下面",
+    "pinyin": "xià miàn",
+    "numericPinyin": "xia4 mian4",
+    "hanViet": "Hạ diện",
+    "pos": "Danh từ",
+    "meaningVi": "bên dưới, phía dưới; sau đây",
+    "radical": "一",
+    "unitId": 7,
+    "example": {
+      "zh": "小猫正在桌子下面睡觉。",
+      "pinyin": "Xiǎomāo zhèngzài zhuōzi xiàmiàn shuìjiào.",
+      "vi": "Chú mèo nhỏ đang ngủ ở bên dưới cái bàn."
+    }
+  },
+  {
+    "id": "hsk2-160",
+    "level": "2",
+    "syllabusNo": 160,
+    "officialHeadword": "下去",
+    "simplified": "下去",
+    "traditional": "下去",
+    "pinyin": "xià qù",
+    "numericPinyin": "xia4 qu4",
+    "hanViet": "Hạ khứ",
+    "pos": "Động từ",
+    "meaningVi": "đi xuống dưới (rời xa người nói); tiếp tục (bổ ngữ)",
+    "radical": "一",
+    "unitId": 3,
+    "example": {
+      "zh": "楼下有人找你，你快下去看看吧。",
+      "pinyin": "Lóuxià yǒu rén zhǎo nǐ, nǐ kuài xiàqù kànkan ba.",
+      "vi": "Dưới nhà có người tìm bạn, bạn mau xuống xem thử đi."
+    },
+    "usageNote": "Ngoài nghĩa vật lý \"đi xuống\", 下去 đặt sau động từ còn mang nghĩa \"tiếp tục làm\": 请说下去 (Xin cứ nói tiếp đi), 坚持学下去 (Kiên trì học tiếp)."
+  },
+  {
+    "id": "hsk2-161",
+    "level": "2",
+    "syllabusNo": 161,
+    "officialHeadword": "小孩儿",
+    "simplified": "小孩儿",
+    "traditional": "小孩兒",
+    "pinyin": "xiǎo háir",
+    "numericPinyin": "xiao3 hair2",
+    "hanViet": "Tiểu hài nhi",
+    "pos": "Danh từ",
+    "meaningVi": "trẻ con, em bé",
+    "radical": "小",
+    "unitId": 2,
+    "example": {
+      "zh": "几个小孩儿在公园里开心地跑来跑去。",
+      "pinyin": "Jǐ ge xiǎoháir zài gōngyuán lǐ kāixīn de pǎolái pǎoqù.",
+      "vi": "Mấy đứa trẻ đang vui vẻ chạy qua chạy lại trong công viên."
+    }
+  },
+  {
+    "id": "hsk2-162",
+    "level": "2",
+    "syllabusNo": 162,
+    "officialHeadword": "小时候",
+    "simplified": "小时候",
+    "traditional": "小時候",
+    "pinyin": "xiǎo shí hou",
+    "numericPinyin": "xiao3 shi2 hou5",
+    "hanViet": "Tiểu thời hậu",
+    "pos": "Danh từ",
+    "meaningVi": "lúc nhỏ, hồi bé, thời thơ ấu",
+    "radical": "小",
+    "unitId": 2,
+    "example": {
+      "zh": "我小时候住在爷爷奶奶家。",
+      "pinyin": "Wǒ xiǎoshíhou zhù zài yéye nǎinai jiā.",
+      "vi": "Hồi nhỏ tôi sống ở nhà ông bà nội."
+    }
+  },
+  {
+    "id": "hsk2-163",
+    "level": "2",
+    "syllabusNo": 163,
+    "officialHeadword": "笑",
+    "simplified": "笑",
+    "traditional": "咲",
+    "pinyin": "xiào",
+    "numericPinyin": "xiao4",
+    "hanViet": "Tiếu",
+    "pos": "Động từ",
+    "meaningVi": "cười, mỉm cười",
+    "radical": "竹",
+    "unitId": 2,
+    "example": {
+      "zh": "听了他的故事，大家都笑了。",
+      "pinyin": "Tīng le tā de gùshi, dàjiā dōu xiào le.",
+      "vi": "Nghe câu chuyện của anh ấy, mọi người đều bật cười."
+    }
+  },
+  {
+    "id": "hsk2-164",
+    "level": "2",
+    "syllabusNo": 164,
+    "officialHeadword": "姓",
+    "simplified": "姓",
+    "traditional": "姓",
+    "pinyin": "xìng",
+    "numericPinyin": "xing4",
+    "hanViet": "Tính",
+    "pos": "Danh từ · Động từ",
+    "meaningVi": "họ; mang họ...",
+    "radical": "女",
+    "classifiers": [
+      "个"
+    ],
+    "unitId": 7,
+    "example": {
+      "zh": "请问您贵姓？——免贵姓王。",
+      "pinyin": "Qǐngwèn nín guìxìng? — Miǎnguì xìng Wáng.",
+      "vi": "Xin hỏi quý danh (họ) của ngài là gì? — Tôi họ Vương ạ."
+    },
+    "usageNote": "Phân biệt 姓 và 叫: 姓 chỉ đi với họ (我姓阮 = Tôi họ Nguyễn), còn 叫 đi với cả họ tên hoặc tên riêng (我叫阮明). Hỏi lịch sự dùng 您贵姓？."
+  },
+  {
+    "id": "hsk2-165",
+    "level": "2",
+    "syllabusNo": 165,
+    "officialHeadword": "姓名",
+    "simplified": "姓名",
+    "traditional": "姓名",
+    "pinyin": "xìng míng",
+    "numericPinyin": "xing4 ming2",
+    "hanViet": "Tính danh",
+    "pos": "Danh từ",
+    "meaningVi": "họ và tên, họ tên đầy đủ",
+    "radical": "女",
+    "unitId": 7,
+    "example": {
+      "zh": "请在表格上面写清楚您的姓名和电话。",
+      "pinyin": "Qǐng zài biǎogé shàngmiàn xiě qīngchu nín de xìngmíng hé diànhuà.",
+      "vi": "Xin hãy viết rõ họ tên và số điện thoại của ngài lên tờ đơn."
+    }
+  },
+  {
+    "id": "hsk2-166",
+    "level": "2",
+    "syllabusNo": 166,
+    "officialHeadword": "颜色",
+    "simplified": "颜色",
+    "traditional": "顏色",
+    "pinyin": "yán sè",
+    "numericPinyin": "yan2 se4",
+    "hanViet": "Nhan sắc",
+    "pos": "Danh từ",
+    "meaningVi": "màu sắc",
+    "radical": "页",
+    "unitId": 4,
+    "example": {
+      "zh": "你最喜欢什么颜色的衣服？",
+      "pinyin": "Nǐ zuì xǐhuan shénme yánsè de yīfu?",
+      "vi": "Bạn thích quần áo màu gì nhất?"
+    },
+    "usageNote": "Chú ý: 颜色 trong tiếng Trung chỉ \"màu sắc\", khác với nghĩa \"nhan sắc (vẻ đẹp ngoại hình)\" trong tiếng Việt."
+  },
+  {
+    "id": "hsk2-167",
+    "level": "2",
+    "syllabusNo": 167,
+    "officialHeadword": "眼睛",
+    "simplified": "眼睛",
+    "traditional": "眼睛",
+    "pinyin": "yǎn jing",
+    "numericPinyin": "yan3 jing5",
+    "hanViet": "Nhãn tinh",
+    "pos": "Danh từ",
+    "meaningVi": "mắt, đôi mắt",
+    "radical": "目",
+    "classifiers": [
+      "只",
+      "双"
+    ],
+    "unitId": 2,
+    "example": {
+      "zh": "看电脑时间太长，眼睛会很累。",
+      "pinyin": "Kàn diànnǎo shíjiān tài cháng, yǎnjing huì hěn lèi.",
+      "vi": "Nhìn máy tính quá lâu, mắt sẽ rất mỏi."
+    },
+    "usageNote": "Phân biệt viết và đọc với 眼镜 (yǎnjìng – kính mắt): 眼睛 có bộ mục 目 (mắt), còn 眼镜 có bộ kim 钅 (kính)."
+  },
+  {
+    "id": "hsk2-168",
+    "level": "2",
+    "syllabusNo": 168,
+    "officialHeadword": "药",
+    "simplified": "药",
+    "traditional": "葯",
+    "pinyin": "yào",
+    "numericPinyin": "yao4",
+    "hanViet": "Dược",
+    "pos": "Danh từ",
+    "meaningVi": "thuốc (chữa bệnh)",
+    "radical": "艹",
+    "unitId": 2,
+    "example": {
+      "zh": "医生让我每天饭后吃三次药。",
+      "pinyin": "Yīshēng ràng wǒ měitiān fànhòu chī sān cì yào.",
+      "vi": "Bác sĩ dặn tôi mỗi ngày uống thuốc ba lần sau bữa ăn."
+    },
+    "usageNote": "Lưu ý: \"uống thuốc\" trong tiếng Trung nói là 吃药 (chī yào, nghĩa đen \"ăn thuốc\"), không dùng 喝药 (trừ thuốc sắc dạng nước)."
+  },
+  {
+    "id": "hsk2-169",
+    "level": "2",
+    "syllabusNo": 169,
+    "officialHeadword": "药店",
+    "simplified": "药店",
+    "traditional": "藥店",
+    "pinyin": "yào diàn",
+    "numericPinyin": "yao4 dian4",
+    "hanViet": "Dược điếm",
+    "pos": "Danh từ",
+    "meaningVi": "hiệu thuốc, nhà thuốc",
+    "radical": "艹",
+    "unitId": 2,
+    "example": {
+      "zh": "前面路口左边就有一家药店。",
+      "pinyin": "Qiánmiàn lùkǒu zuǒbian jiù yǒu yì jiā yàodiàn.",
+      "vi": "Bên trái ngã tư phía trước có ngay một hiệu thuốc."
+    }
+  },
+  {
+    "id": "hsk2-170",
+    "level": "2",
+    "syllabusNo": 170,
+    "officialHeadword": "爷爷",
+    "simplified": "爷爷",
+    "traditional": "爺爺",
+    "pinyin": "yé ye",
+    "numericPinyin": "ye2 ye5",
+    "hanViet": "Gia gia",
+    "pos": "Danh từ",
+    "meaningVi": "ông nội; ông (cách gọi thân mật cụ ông)",
+    "radical": "父",
+    "classifiers": [
+      "个"
+    ],
+    "unitId": 2,
+    "example": {
+      "zh": "爷爷每天早上都去公园散步。",
+      "pinyin": "Yéye měitiān zǎoshang dōu qù gōngyuán sànbù.",
+      "vi": "Mỗi sáng ông nội đều đi công viên tản bộ."
+    }
+  },
+  {
+    "id": "hsk2-171",
+    "level": "2",
+    "syllabusNo": 171,
+    "officialHeadword": "一会儿",
+    "simplified": "一会儿",
+    "traditional": "一會兒",
+    "pinyin": "yí huìr",
+    "numericPinyin": "yi2 huir4",
+    "hanViet": "Nhất hội nhi",
+    "pos": "Số lượng từ · Phó từ",
+    "meaningVi": "một lát, một lúc; chốc nữa",
+    "radical": "一",
+    "unitId": 8,
+    "example": {
+      "zh": "请坐下休息一会儿，茶马上就好了。",
+      "pinyin": "Qǐng zuòxia xiūxi yíhuìr, chá mǎshàng jiù hǎo le.",
+      "vi": "Mời ngồi xuống nghỉ một lát, trà sắp xong ngay đây."
+    },
+    "usageNote": "Có thể đặt sau động từ làm bổ ngữ thời lượng (等一会儿 = đợi một lát, 看一会儿电视 = xem ti vi một lúc) hoặc đặt đầu câu nghĩa là \"chốc nữa\" (一会儿见! = Lát nữa gặp nhé!)."
+  },
+  {
+    "id": "hsk2-172",
+    "level": "2",
+    "syllabusNo": 172,
+    "officialHeadword": "已经",
+    "simplified": "已经",
+    "traditional": "已經",
+    "pinyin": "yǐ jīng",
+    "numericPinyin": "yi3 jing1",
+    "hanViet": "Dĩ kinh",
+    "pos": "Phó từ",
+    "meaningVi": "đã, rồi",
+    "radical": "己",
+    "unitId": 8,
+    "example": {
+      "zh": "现在已经晚上十一点了，快睡觉吧。",
+      "pinyin": "Xiànzài yǐjīng wǎnshang shíyī diǎn le, kuài shuìjiào ba.",
+      "vi": "Bây giờ đã mười một giờ tối rồi, mau đi ngủ thôi."
+    },
+    "usageNote": "Thường kết hợp với 了 ở cuối câu: 已经……了 (我已经吃过午饭了 = Tôi đã ăn trưa rồi)."
+  },
+  {
+    "id": "hsk2-173",
+    "level": "2",
+    "syllabusNo": 173,
+    "officialHeadword": "一起",
+    "simplified": "一起",
+    "traditional": "一起",
+    "pinyin": "yì qǐ",
+    "numericPinyin": "yi4 qi3",
+    "hanViet": "Nhất khởi",
+    "pos": "Phó từ",
+    "meaningVi": "cùng nhau, cùng với nhau",
+    "radical": "一",
+    "unitId": 5,
+    "example": {
+      "zh": "星期天我们一起去爬山吧！",
+      "pinyin": "Xīngqītiān wǒmen yìqǐ qù páshān ba!",
+      "vi": "Chủ nhật chúng ta cùng nhau đi leo núi nhé!"
+    },
+    "usageNote": "Luôn đứng TRƯỚC động từ: 和/跟 + [ai] + 一起 + Động từ (我和朋友一起学习 – Tôi học cùng bạn)."
+  },
+  {
+    "id": "hsk2-174",
+    "level": "2",
+    "syllabusNo": 174,
+    "officialHeadword": "意思",
+    "simplified": "意思",
+    "traditional": "意思",
+    "pinyin": "yì si",
+    "numericPinyin": "yi4 si5",
+    "hanViet": "Ý tư",
+    "pos": "Danh từ",
+    "meaningVi": "ý nghĩa, nghĩa; ý kiến, ý tứ",
+    "radical": "心",
+    "classifiers": [
+      "个"
+    ],
+    "unitId": 5,
+    "example": {
+      "zh": "老师，请问这个词是什么意思？",
+      "pinyin": "Lǎoshī, qǐngwèn zhège cí shì shénme yìsi?",
+      "vi": "Thưa thầy, xin hỏi từ này có nghĩa là gì ạ?"
+    }
+  },
+  {
+    "id": "hsk2-175",
+    "level": "2",
+    "syllabusNo": 175,
+    "officialHeadword": "阴",
+    "simplified": "阴",
+    "traditional": "陰",
+    "pinyin": "yīn",
+    "numericPinyin": "yin1",
+    "hanViet": "Âm",
+    "pos": "Tính từ",
+    "meaningVi": "âm u, râm mát, nhiều mây (thời tiết)",
+    "radical": "阝",
+    "unitId": 1,
+    "example": {
+      "zh": "今天天气有点儿阴，可能会下雨。",
+      "pinyin": "Jīntiān tiānqì yǒudiǎnr yīn, kěnéng huì xiàyǔ.",
+      "vi": "Thời tiết hôm nay hơi âm u, có thể sẽ mưa."
+    }
+  },
+  {
+    "id": "hsk2-176",
+    "level": "2",
+    "syllabusNo": 176,
+    "officialHeadword": "因为",
+    "simplified": "因为",
+    "traditional": "因為",
+    "pinyin": "yīn wèi",
+    "numericPinyin": "yin1 wei4",
+    "hanViet": "Nhân vị",
+    "pos": "Giới từ · Liên từ",
+    "meaningVi": "bởi vì, do, vì",
+    "radical": "囗",
+    "unitId": 8,
+    "example": {
+      "zh": "因为生病了，所以我今天没去上班。",
+      "pinyin": "Yīnwèi shēngbìng le, suǒyǐ wǒ jīntiān méi qù shàngbān.",
+      "vi": "Bởi vì bị ốm nên hôm nay tôi không đi làm."
+    },
+    "usageNote": "Cấu trúc nhân quả chuẩn: 因为 + [nguyên nhân]，所以 + [kết quả]. Trong tiếng Trung dùng cả 因为 và 所以 cùng lúc là hoàn toàn tự nhiên."
+  },
+  {
+    "id": "hsk2-177",
+    "level": "2",
+    "syllabusNo": 177,
+    "officialHeadword": "游",
+    "simplified": "游",
+    "traditional": "游",
+    "pinyin": "yóu",
+    "numericPinyin": "you2",
+    "hanViet": "Du",
+    "pos": "Động từ",
+    "meaningVi": "bơi",
+    "radical": "氵",
+    "unitId": 5,
+    "example": {
+      "zh": "他游得很快，像一条鱼一样。",
+      "pinyin": "Tā yóu de hěn kuài, xiàng yì tiáo yú yíyàng.",
+      "vi": "Anh ấy bơi rất nhanh, giống như một con cá vậy."
+    }
+  },
+  {
+    "id": "hsk2-178",
+    "level": "2",
+    "syllabusNo": 178,
+    "officialHeadword": "游泳",
+    "simplified": "游泳",
+    "traditional": "游泳",
+    "pinyin": "yóu yǒng",
+    "numericPinyin": "you2 yong3",
+    "hanViet": "Du vịnh",
+    "pos": "Động từ",
+    "meaningVi": "bơi lội, đi bơi",
+    "radical": "氵",
+    "unitId": 5,
+    "example": {
+      "zh": "夏天我最喜欢去游泳。",
+      "pinyin": "Xiàtiān wǒ zuì xǐhuan qù yóuyǒng.",
+      "vi": "Mùa hè tôi thích đi bơi nhất."
+    },
+    "usageNote": "Là động từ ly hợp (游 + 泳): nói \"bơi 1 tiếng\" phải tách ra là 游了一个小时泳."
+  },
+  {
+    "id": "hsk2-179",
+    "level": "2",
+    "syllabusNo": 179,
+    "officialHeadword": "有意思",
+    "simplified": "有意思",
+    "traditional": "有意思",
+    "pinyin": "yǒu yì si",
+    "numericPinyin": "you3 yi4 si5",
+    "hanViet": "Hữu ý tư",
+    "pos": "Cụm từ",
+    "meaningVi": "thú vị, hay, hấp dẫn",
+    "radical": "月",
+    "unitId": 5,
+    "example": {
+      "zh": "我觉得这本中文故事书非常有意思。",
+      "pinyin": "Wǒ juéde zhè běn Zhōngwén gùshishū fēicháng yǒuyìsi.",
+      "vi": "Tôi thấy quyển truyện tiếng Trung này vô cùng thú vị."
+    }
+  },
+  {
+    "id": "hsk2-180",
+    "level": "2",
+    "syllabusNo": 180,
+    "officialHeadword": "有时",
+    "simplified": "有时",
+    "traditional": "有時",
+    "pinyin": "yǒu shí",
+    "numericPinyin": "you3 shi2",
+    "hanViet": "Hữu thời",
+    "pos": "Phó từ",
+    "meaningVi": "đôi khi, thỉnh thoảng, có lúc",
+    "radical": "月",
+    "unitId": 6,
+    "example": {
+      "zh": "周末我有时在家看书，有时出去跑步。",
+      "pinyin": "Zhōumò wǒ yǒushí zài jiā kànshū, yǒushí chūqù pǎobù.",
+      "vi": "Cuối tuần tôi có lúc ở nhà đọc sách, có lúc ra ngoài chạy bộ."
+    },
+    "usageNote": "Tương đương với 有时候 (có lúc, thỉnh thoảng), rất hay dùng thành cặp 有时……，有时……."
+  },
+  {
+    "id": "hsk2-181",
+    "level": "2",
+    "syllabusNo": 181,
+    "officialHeadword": "右",
+    "simplified": "右",
+    "traditional": "右",
+    "pinyin": "yòu",
+    "numericPinyin": "you4",
+    "hanViet": "Hữu",
+    "pos": "Danh từ",
+    "meaningVi": "phải, bên phải",
+    "radical": "口",
+    "unitId": 7,
+    "example": {
+      "zh": "往前走到路口，然后往右拐就到了。",
+      "pinyin": "Wǎng qián zǒu dào lùkǒu, ránhòu wǎng yòu guǎi jiù dào le.",
+      "vi": "Đi thẳng đến ngã tư rồi rẽ phải là tới."
+    }
+  },
+  {
+    "id": "hsk2-182",
+    "level": "2",
+    "syllabusNo": 182,
+    "officialHeadword": "右边",
+    "simplified": "右边",
+    "traditional": "右邊",
+    "pinyin": "yòu bian",
+    "numericPinyin": "you4 bian5",
+    "hanViet": "Hữu biên",
+    "pos": "Danh từ",
+    "meaningVi": "bên phải, phía bên phải",
+    "radical": "口",
+    "unitId": 7,
+    "example": {
+      "zh": "饭馆在书店的右边。",
+      "pinyin": "Fànguǎn zài shūdiàn de yòubian.",
+      "vi": "Quán ăn ở bên phải hiệu sách."
+    }
+  },
+  {
+    "id": "hsk2-183",
+    "level": "2",
+    "syllabusNo": 183,
+    "officialHeadword": "鱼",
+    "simplified": "鱼",
+    "traditional": "魚",
+    "pinyin": "yú",
+    "numericPinyin": "yu2",
+    "hanViet": "Ngư",
+    "pos": "Danh từ",
+    "meaningVi": "con cá, món cá",
+    "radical": "鱼",
+    "unitId": 3,
+    "example": {
+      "zh": "妈妈做的红烧鱼非常好吃。",
+      "pinyin": "Māma zuò de hóngshāoyú fēicháng hǎochī.",
+      "vi": "Món cá kho tàu mẹ nấu vô cùng ngon."
+    },
+    "usageNote": "Trong Tết Trung Quốc thường có món cá vì 鱼 (yú) đồng âm với 余 (dư dả), chúc 年年有余 (năm nào cũng dư dả). Lượng từ của cá là 条 (一条鱼)."
+  },
+  {
+    "id": "hsk2-184",
+    "level": "2",
+    "syllabusNo": 184,
+    "officialHeadword": "远",
+    "simplified": "远",
+    "traditional": "遠",
+    "pinyin": "yuǎn",
+    "numericPinyin": "yuan3",
+    "hanViet": "Viễn",
+    "pos": "Tính từ",
+    "meaningVi": "xa, xa xôi",
+    "radical": "辶",
+    "unitId": 1,
+    "example": {
+      "zh": "机场离市中心有点儿远，我们早点儿出门吧。",
+      "pinyin": "Jīchǎng lí shìzhōngxīn yǒudiǎnr yuǎn, wǒmen zǎodiǎnr chūmén ba.",
+      "vi": "Sân bay cách trung tâm thành phố hơi xa, chúng ta ra khỏi nhà sớm một chút nhé."
+    }
+  },
+  {
+    "id": "hsk2-185",
+    "level": "2",
+    "syllabusNo": 185,
+    "officialHeadword": "运动",
+    "simplified": "运动",
+    "traditional": "運動",
+    "pinyin": "yùn dòng",
+    "numericPinyin": "yun4 dong4",
+    "hanViet": "Vận động",
+    "pos": "Động từ · Danh từ",
+    "meaningVi": "tập thể dục, vận động; thể thao",
+    "radical": "辶",
+    "classifiers": [
+      "场"
+    ],
+    "unitId": 5,
+    "example": {
+      "zh": "你最喜欢什么运动？我喜欢游泳和跑步。",
+      "pinyin": "Nǐ zuì xǐhuan shénme yùndòng? Wǒ xǐhuan yóuyǒng hé pǎobù.",
+      "vi": "Bạn thích môn thể thao nào nhất? Tôi thích bơi lội và chạy bộ."
+    }
+  },
+  {
+    "id": "hsk2-186",
+    "level": "2",
+    "syllabusNo": 186,
+    "officialHeadword": "站1",
+    "simplified": "站",
+    "traditional": "站",
+    "pinyin": "zhàn",
+    "numericPinyin": "zhan4",
+    "hanViet": "Trạm",
+    "pos": "Danh từ",
+    "meaningVi": "trạm, ga, bến (tàu điện, xe buýt, tàu hỏa)",
+    "radical": "立",
+    "unitId": 1,
+    "example": {
+      "zh": "坐地铁三站就到商场了。",
+      "pinyin": "Zuò dìtiě sān zhàn jiù dào shāngchǎng le.",
+      "vi": "Đi tàu điện ngầm ba trạm là tới trung tâm thương mại."
+    },
+    "usageNote": "Ở HSK 2, 站1 là danh từ/lượng từ chỉ bến tàu xe (火车站, 地铁站, 下一站 = trạm tiếp theo, 坐三站 = đi 3 trạm)."
+  },
+  {
+    "id": "hsk2-187",
+    "level": "2",
+    "syllabusNo": 187,
+    "officialHeadword": "丈夫",
+    "simplified": "丈夫",
+    "traditional": "丈夫",
+    "pinyin": "zhàng fu",
+    "numericPinyin": "zhang4 fu5",
+    "hanViet": "Trượng phu",
+    "pos": "Danh từ",
+    "meaningVi": "chồng",
+    "radical": "一",
+    "classifiers": [
+      "个"
+    ],
+    "unitId": 2,
+    "example": {
+      "zh": "她的丈夫是一家医院的医生。",
+      "pinyin": "Tā de zhàngfu shì yì jiā yīyuàn de yīshēng.",
+      "vi": "Chồng của cô ấy là bác sĩ ở một bệnh viện."
+    }
+  },
+  {
+    "id": "hsk2-188",
+    "level": "2",
+    "syllabusNo": 188,
+    "officialHeadword": "这么",
+    "simplified": "这么",
+    "traditional": "這麼",
+    "pinyin": "zhè me",
+    "numericPinyin": "zhe4 me5",
+    "hanViet": "Giá ma",
+    "pos": "Đại từ",
+    "meaningVi": "như thế này, đến mức này, thế này cơ à",
+    "radical": "辶",
+    "unitId": 4,
+    "example": {
+      "zh": "你今天怎么来得这么早？",
+      "pinyin": "Nǐ jīntiān zěnme lái de zhème zǎo?",
+      "vi": "Sao hôm nay bạn lại đến sớm thế này?"
+    },
+    "usageNote": "这么 + Tính từ/Động từ biểu thị mức độ cao ngay trước mắt (这么大 = to thế này, 这么快 = nhanh thế này), đối ứng với 那么 (chỉ cái xa hơn hoặc đã nhắc trước)."
+  },
+  {
+    "id": "hsk2-189",
+    "level": "2",
+    "syllabusNo": 189,
+    "officialHeadword": "这样",
+    "simplified": "这样",
+    "traditional": "這樣",
+    "pinyin": "zhè yàng",
+    "numericPinyin": "zhe4 yang4",
+    "hanViet": "Giá dạng",
+    "pos": "Đại từ",
+    "meaningVi": "như thế này, như vậy, cách này",
+    "radical": "辶",
+    "unitId": 8,
+    "example": {
+      "zh": "这样做非常方便，大家都很满意。",
+      "pinyin": "Zhèyàng zuò fēicháng fāngbiàn, dàjiā dōu hěn mǎnyì.",
+      "vi": "Làm như vậy vô cùng tiện lợi, mọi người đều rất hài lòng."
+    }
+  },
+  {
+    "id": "hsk2-190",
+    "level": "2",
+    "syllabusNo": 190,
+    "officialHeadword": "着",
+    "simplified": "着",
+    "traditional": "著",
+    "pinyin": "zhe",
+    "numericPinyin": "zhe5",
+    "hanViet": "Trứ",
+    "pos": "Trợ từ",
+    "meaningVi": "đang (trợ từ động thái đặt sau động từ biểu thị trạng thái duy trì tiếp diễn)",
+    "radical": "目",
+    "unitId": 8,
+    "example": {
+      "zh": "教室的门开着，你可以直接进去。",
+      "pinyin": "Jiàoshì de mén kāizhe, nǐ kěyǐ zhíjiē jìnqù.",
+      "vi": "Cửa phòng học đang mở sẵn, bạn có thể đi thẳng vào."
+    },
+    "usageNote": "Phân biệt 着 và 正在: 正在 nhấn mạnh hành động đang diễn ra động (他正在穿衣服 = Anh ấy đang mặc áo), còn 着 nhấn mạnh trạng thái đang giữ nguyên (他穿着白色衣服 = Anh ấy đang mặc sẵn áo trắng)."
+  },
+  {
+    "id": "hsk2-191",
+    "level": "2",
+    "syllabusNo": 191,
+    "officialHeadword": "正",
+    "simplified": "正",
+    "traditional": "正",
+    "pinyin": "zhèng",
+    "numericPinyin": "zheng4",
+    "hanViet": "Chính",
+    "pos": "Phó từ · Tính từ",
+    "meaningVi": "đang (làm gì); đúng, vừa vặn; ngay ngắn, chính trực",
+    "radical": "止",
+    "unitId": 8,
+    "example": {
+      "zh": "我正准备给你打电话，你就来了。",
+      "pinyin": "Wǒ zhèng zhǔnbèi gěi nǐ dǎ diànhuà, nǐ jiù lái le.",
+      "vi": "Tôi đang định gọi điện cho bạn thì bạn lại đến ngay."
+    },
+    "usageNote": "Khi làm phó từ chỉ hành động đang diễn ra, 正 thường dùng ngắn gọn thay cho 正在, hay đi với 呢 ở cuối câu (我正吃饭呢)."
+  },
+  {
+    "id": "hsk2-192",
+    "level": "2",
+    "syllabusNo": 192,
+    "officialHeadword": "周",
+    "simplified": "周",
+    "traditional": "周",
+    "pinyin": "zhōu",
+    "numericPinyin": "zhou1",
+    "hanViet": "Chu",
+    "pos": "Danh từ · Lượng từ",
+    "meaningVi": "tuần, tuần lễ; chu kỳ",
+    "radical": "口",
+    "unitId": 5,
+    "example": {
+      "zh": "我们每周都有三节汉语课。",
+      "pinyin": "Wǒmen měi zhōu dōu yǒu sān jié Hànyǔ kè.",
+      "vi": "Mỗi tuần chúng tôi đều có ba tiết học tiếng Trung."
+    },
+    "usageNote": "周 ngắn gọn hơn 星期 và không cần lượng từ 个 khi đếm: 一周 (1 tuần), 两周 (2 tuần), 周一 (thứ Hai), 周末 (cuối tuần)."
+  },
+  {
+    "id": "hsk2-193",
+    "level": "2",
+    "syllabusNo": 193,
+    "officialHeadword": "准备",
+    "simplified": "准备",
+    "traditional": "準備",
+    "pinyin": "zhǔn bèi",
+    "numericPinyin": "zhun3 bei4",
+    "hanViet": "Chuẩn bị",
+    "pos": "Động từ",
+    "meaningVi": "chuẩn bị; dự định, định làm gì",
+    "radical": "冫",
+    "unitId": 1,
+    "example": {
+      "zh": "我已经准备好去旅游的东西了。",
+      "pinyin": "Wǒ yǐjīng zhǔnbèihǎo qù lǚyóu de dōngxi le.",
+      "vi": "Tôi đã chuẩn bị xong xuôi đồ đạc đi du lịch rồi."
+    }
+  },
+  {
+    "id": "hsk2-194",
+    "level": "2",
+    "syllabusNo": 194,
+    "officialHeadword": "自己",
+    "simplified": "自己",
+    "traditional": "自己",
+    "pinyin": "zì jǐ",
+    "numericPinyin": "zi4 ji3",
+    "hanViet": "Tự kỷ",
+    "pos": "Đại từ",
+    "meaningVi": "bản thân, tự mình, chính mình",
+    "radical": "自",
+    "unitId": 6,
+    "example": {
+      "zh": "这些题都是我自己做完的。",
+      "pinyin": "Zhèxiē tí dōu shì wǒ zìjǐ zuòwán de.",
+      "vi": "Những câu bài tập này đều là do chính tôi tự làm xong."
+    },
+    "usageNote": "Có thể dùng độc lập hoặc đứng sau đại từ nhân xưng để nhấn mạnh: 我自己 (chính tôi), 你自己 (tự bạn), 他自己 (chính anh ấy)."
+  },
+  {
+    "id": "hsk2-195",
+    "level": "2",
+    "syllabusNo": 195,
+    "officialHeadword": "走",
+    "simplified": "走",
+    "traditional": "走",
+    "pinyin": "zǒu",
+    "numericPinyin": "zou3",
+    "hanViet": "Tẩu",
+    "pos": "Động từ",
+    "meaningVi": "đi, bước đi; rời đi, đi khỏi",
+    "radical": "走",
+    "unitId": 5,
+    "example": {
+      "zh": "时间不早了，我该走了。",
+      "pinyin": "Shíjiān bù zǎo le, wǒ gāi zǒu le.",
+      "vi": "Không còn sớm nữa, tôi phải đi rồi."
+    }
+  },
+  {
+    "id": "hsk2-196",
+    "level": "2",
+    "syllabusNo": 196,
+    "officialHeadword": "走路",
+    "simplified": "走路",
+    "traditional": "走路",
+    "pinyin": "zǒu lù",
+    "numericPinyin": "zou3 lu4",
+    "hanViet": "Tẩu lộ",
+    "pos": "Động từ",
+    "meaningVi": "đi bộ",
+    "radical": "走",
+    "unitId": 5,
+    "example": {
+      "zh": "我家离学校很近，我每天走路去上学。",
+      "pinyin": "Wǒ jiā lí xuéxiào hěn jìn, wǒ měitiān zǒulù qù shàngxué.",
+      "vi": "Nhà tôi rất gần trường, mỗi ngày tôi đều đi bộ đi học."
+    }
+  },
+  {
+    "id": "hsk2-197",
+    "level": "2",
+    "syllabusNo": 197,
+    "officialHeadword": "足球",
+    "simplified": "足球",
+    "traditional": "足球",
+    "pinyin": "zú qiú",
+    "numericPinyin": "zu2 qiu2",
+    "hanViet": "Túc cầu",
+    "pos": "Danh từ",
+    "meaningVi": "bóng đá, quả bóng đá",
+    "radical": "足",
+    "classifiers": [
+      "个"
+    ],
+    "unitId": 5,
+    "example": {
+      "zh": "哥哥非常喜欢看足球比赛。",
+      "pinyin": "Gēge fēicháng xǐhuan kàn zúqiú bǐsài.",
+      "vi": "Anh trai vô cùng thích xem các trận đấu bóng đá."
+    }
+  },
+  {
+    "id": "hsk2-198",
+    "level": "2",
+    "syllabusNo": 198,
+    "officialHeadword": "最",
+    "simplified": "最",
+    "traditional": "最",
+    "pinyin": "zuì",
+    "numericPinyin": "zui4",
+    "hanViet": "Tối",
+    "pos": "Phó từ",
+    "meaningVi": "nhất (biểu thị mức độ cao nhất)",
+    "radical": "曰",
+    "unitId": 4,
+    "example": {
+      "zh": "在所有的水果中，我最喜欢吃苹果。",
+      "pinyin": "Zài suǒyǒu de shuǐguǒ zhōng, wǒ zuì xǐhuan chī píngguǒ.",
+      "vi": "Trong tất cả các loại trái cây, tôi thích ăn táo nhất."
+    },
+    "usageNote": "Khác tiếng Việt (đặt \"nhất\" ở sau), 最 luôn đặt TRƯỚC tính từ hoặc động từ tâm lý: 最好 (tốt nhất), 最贵 (đắt nhất), 最喜欢 (thích nhất)."
+  },
+  {
+    "id": "hsk2-199",
+    "level": "2",
+    "syllabusNo": 199,
+    "officialHeadword": "左",
+    "simplified": "左",
+    "traditional": "左",
+    "pinyin": "zuǒ",
+    "numericPinyin": "zuo3",
+    "hanViet": "Tả",
+    "pos": "Danh từ",
+    "meaningVi": "trái, bên trái",
+    "radical": "工",
+    "unitId": 7,
+    "example": {
+      "zh": "请先往左看，再往右看，然后过马路。",
+      "pinyin": "Qǐng xiān wǎng zuǒ kàn, zài wǎng yòu kàn, ránhòu guò mǎlù.",
+      "vi": "Xin hãy nhìn bên trái trước, rồi nhìn bên phải, sau đó mới qua đường."
+    }
+  },
+  {
+    "id": "hsk2-200",
+    "level": "2",
+    "syllabusNo": 200,
+    "officialHeadword": "左边",
+    "simplified": "左边",
+    "traditional": "左邊",
+    "pinyin": "zuǒ bian",
+    "numericPinyin": "zuo3 bian5",
+    "hanViet": "Tả biên",
+    "pos": "Danh từ",
+    "meaningVi": "bên trái, phía bên trái",
+    "radical": "工",
+    "unitId": 7,
+    "example": {
+      "zh": "地铁站就在商场的左边。",
+      "pinyin": "Dìtiězhàn jiù zài shāngchǎng de zuǒbian.",
+      "vi": "Ga tàu điện ngầm ở ngay bên trái trung tâm thương mại."
+    }
+  }
+]

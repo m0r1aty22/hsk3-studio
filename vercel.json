@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!assets/|data/|hanzi-data/|[^/]+\\.[^/]+).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
